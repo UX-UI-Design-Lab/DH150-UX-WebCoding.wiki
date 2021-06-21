@@ -27,7 +27,7 @@ This reading/video will be helpful:
 - [Disability, Universal Design, and the Digital Humanities by George H. Williams](https://dhdebates.gc.cuny.edu/read/untitled-88c11800-9446-469b-a3be-3fdb36bfbd1e/section/2a59a6fe-3e93-43ae-a42f-1b26d1b4becc)
 - [w3c accessibility perspectives](https://youtu.be/3f31oufqFSM)
 
-I will pair you up to discuss - while, you take notes (on ccle) what you learned from your partner. After the pair discussion, we will have a short time to share you learned to the class. 
+I will pair you up to discuss - while, you take notes (on ccle) what you learned from your partner. After the pair discussion, we will have a short time to share with classmate what you learned. 
 
 
 ### Setting up
@@ -39,8 +39,11 @@ We will explore how to use code editor [atom](https://atom.io) - and you will in
 
 You will be asked to create an account in [Github](https://github.com) if you don't have any yet.
 - and create a repository and create the default readme.md
-- write something in readme.md via github interface and test the preview -- save(commit)
-- create a new file, write something, and save it as .html - test the preview -- save(commit)
+- write something in readme.md via github interface and test the preview -- save(commit changes)
+- create a new file, write something, and save it as .html - test the preview -- save(commit changes) -- it may take some time to check because of some backend(server) side process.
 - publish the page and get the url
+
+We will try to connect github account to atom editor. 
+- 
 
 
