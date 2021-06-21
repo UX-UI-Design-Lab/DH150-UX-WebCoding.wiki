@@ -86,7 +86,9 @@ Test your first file edited from atom to github, then publish it as a webpage.
 - save it (ex. as assignment01.html) in the folder you can manage
 - upload it to github repository (ex. DH150-ux-webcoding from the above)
 - find the url (it will look like this: YOUR_ACCOUNT_NAME.github.io/YOUR_REPOSITORY/filename.html, for example https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/assignment01.html)
-- submit the github url to ccle
+- then, check accessibility and SEO of your assignment01.html 
+-- what is the score? 
+-- can you guess (by the error) how you might improve the score? 
 
 note: We *might* try to connect github account to atom editor - so you can directly push the file to the server. But the ux of this process is not very friendly and need to use command line (terminal). If you feel comfortable with git, please set it up for your own convenience.
 
