@@ -90,7 +90,7 @@ Test your first file edited from atom to github, then publish it as a webpage.
 -- what is the score? 
 -- can you guess (by the error) how you might improve the score? 
 
-note: We *might* try to connect github account to atom editor - so you can directly push the file to the server. But the ux of this process is not very friendly and need to use command line (terminal). If you feel comfortable with git, please set it up for your own convenience.
+note: We *might* try to connect github account to atom editor - so you can directly push the file to the server. But the ux of this process is not very friendly and need to use command line (terminal). If you feel comfortable with git, please feel free to set it up for your own convenience.
 
 
 
