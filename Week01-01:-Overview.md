@@ -57,8 +57,10 @@ I will use Chrome for the main browser. In Chrome, you can open development tool
 Go to the far right tab to find "lighthouse"; check accessibility and SEO (desktop); and click "generate report"
 
 Share what you can see as a result. (screen-capture the summary and/or save the report)
+- save the two scores of accessibility and SEO per each website, check all five websites.
 - what do you find it interesting?
 - you should have many questions about the unfamiliar terms and code. We will learn about them one by one.
+
 
 ### Setting up
 
@@ -79,14 +81,15 @@ Test your first file edited from atom to github, then publish it as a webpage.
 -- Web-accessibility project: XXX
 -- DH150, 2021 summar
 -- assignment01: setup and notes
-- test (cmd + i, in mac) or goto atom menu > package > script > run script (it will look different from what you see in the editor, don't be alarmed, we will make it better one by one.)
+-- list of the websites and their scores
+- preview (cmd + i, in mac) or goto atom menu > package > script > run script (it will look different from what you see in the editor, don't be alarmed, we will make it better one by one.)
 - save it (ex. as assignment01.html) in the folder you can manage
 - upload it to github repository (ex. DH150-ux-webcoding from the above)
 - find the url (it will look like this: YOUR_ACCOUNT_NAME.github.io/YOUR_REPOSITORY/filename.html, for example https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/assignment01.html)
-
+- submit the github url to ccle
 
 note: We *might* try to connect github account to atom editor - so you can directly push the file to the server. But the ux of this process is not very friendly and need to use command line (terminal). If you feel comfortable with git, please set it up for your own convenience.
 
-- 
+
 
 
