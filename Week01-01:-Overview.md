@@ -2,8 +2,9 @@
 1. understand what we will learn/do + how to success (15min)
 2. understand who we are working with: classmates and instructor (15min)
 3. understand the topic of the course, pair discussion (20min)
-4. understand the tools we will use: atom and github, and chrome browser's dev tool (30min)
-5. start the project + assignment01
+4. Start the project research + assignment01
+5. Demonstration: atom and github, and chrome browser's dev tool (30min)
+
 
 ---
 
@@ -27,8 +28,37 @@ This reading/video will be helpful:
 - [Disability, Universal Design, and the Digital Humanities by George H. Williams](https://dhdebates.gc.cuny.edu/read/untitled-88c11800-9446-469b-a3be-3fdb36bfbd1e/section/2a59a6fe-3e93-43ae-a42f-1b26d1b4becc)
 - [w3c accessibility perspectives](https://youtu.be/3f31oufqFSM)
 
-I will pair you up to discuss - while, you take notes (on ccle) what you learned from your partner. After the pair discussion, we will have a short time to share with classmate what you learned. 
+I will pair you up for the small-group discussion - while, you take notes (on ccle) what you learned from your partner. After the pair discussion, we will have a short time to share with classmate what you learned. 
 
+### Start the project & assignment01
+
+The next question would be, how do we know which website is better than the other in terms of accessibility? 
+
+We will measure the web-accessibility by using browser's development tool. I will show you how to open the development tool in Chrome browser and how to measure the web accessibility (and SEO).
+
+#### Step01: List up the five+ museum websites
+
+I will ask you do some research on the websites for your project. In this summer, let's try what we can do for the museum websites. Any kinds of museum should be okay, private/public, art/science or others, and anywhere (but test the English version if possible) any size. Is there any museum you want to visit? Before you put the search keywords, write down some candidates -- like 5 museums. Then, search and check if those museums have their website. 
+Copy the name of the museum + url you found. 
+
+For example, I like Getty (who doesn't? :) - I list up the Getty (https://getty.edu/). 
+But I know their research tool website is quite unfinished yet (https://www.getty.edu/research/tools/) -- I may want to analyze this page.
+
+I have heard there is Snoopy museum in CA (did you know that?) - so I searched it (https://schulzmuseum.org/). After navigating the menus, I feel that the timeline page may have some work on accessibility. (https://schulzmuseum.org/timeline/)
+
+Like this, pick at least five candidates and have the url (of the specific page).
+
+To avoid duplication of choices, I *may* assign a certain condition for each of you.
+
+#### Step02: open development tool in (chrome) browser and diagnose
+
+I will use Chrome for the main browser. In Chrome, you can open development tool by menu > view > developer > developer tools or right-click on the webpage opened in the browser > inspect. 
+
+Go to the far right tab to find "lighthouse"; check accessibility and SEO (desktop); and click "generate report"
+
+Share what you can see as a result. (screen-capture the summary and/or save the report)
+- what do you find it interesting?
+- you should have many questions about the unfamiliar terms and code. We will learn about them one by one.
 
 ### Setting up
 
