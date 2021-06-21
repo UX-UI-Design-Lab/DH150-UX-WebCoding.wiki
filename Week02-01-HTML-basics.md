@@ -3,6 +3,7 @@ Objectives:
 2. discussion: hypertext
 3. activity: simple webpage with text, links, images
 4. semantic structure
-5. (advanced: concepts of xml, json, schema.org)
+5. activity: # (bypass block, permalink), alt-test
+
 
 ---
