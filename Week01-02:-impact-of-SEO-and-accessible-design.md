@@ -16,5 +16,5 @@ Objectives:
 - What is good when your website has better SEO?
 - What kind of errors/ warnings Ms. Sumilang experienced in her SEO project?
 - What was the solution that worked to improve SEO? 
-- Discussion: 
+- Discussion: How can we make search engine more human-centered by utilizing SEO?
 
