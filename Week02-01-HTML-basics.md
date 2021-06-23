@@ -3,7 +3,7 @@ Objectives:
 2. discussion: hypertext
 3. activity: simple webpage with text, links, images
 4. semantic structure
-5. activity: # (bypass block, permalink), alt-test
+5. activity: # (bypass block, permalink), alt-text
 
 
 ---
