@@ -142,7 +142,9 @@ We want to focus on the content sectioning this week and may explore some more a
 
 If you recall how books or newspapers are organized by sections, you can easily grasp the idea of this semantic structure. The news paper has a big headline and some other secondary headline in front with some introductory paragraph. Let's think it as `<main>` of the contents - the most important and relevant information of the day (or the book). There can be some `<section>` -s in side of main - or if the contents is irrelevant to the main event, there can be some other `<section>` -s following. Each `<section>` may have several `<article>`-s. For example, today's headline (`<main>`) in NPR is the Miami-Surfside-condo-collapse. But there is no rigid structure/rule how you should organize the relationship between `<main>`, `<section>`, or `<article>`. It is up to the information architect, content strategist, or someone in charge ("chief editor") who make a decision which one can be pulled up as the important thing to show. 
 
-So, let's organize the html code of activity-week02-1.html. It may look like this (yours would have more contents).
+Besides, you may want to have `<header>` and '<footer>` to organize the information which may not the content(=news) itself but useful for the readers(=users) to understand the information and the structure. In `<header>` may contain some heading elements but also a logo, a search form, an author name. A `<footer>` typically contains information about copyright data or contact information.  - so the footer, it may be useful to know how to add copyright symbol `&copy;` + [mailto:](https://css-tricks.com/snippets/html/mailto-links/) hypertext. 
+
+So, let's organize the html code of activity-week02-1.html by this sectional semantic structure. It may look like this (yours would have more contents).
 
      <!DOCTYPE html>
           <html>
@@ -178,6 +180,8 @@ So, let's organize the html code of activity-week02-1.html. It may look like thi
               </section>
 
               <section> some analysis </section>
+
+             <footer> YOUR NAME&copy; 2021 | contact <a href="mailto:someone@gmail.com"> someone@gmail.com </a>
 
           <script> </script>
 
