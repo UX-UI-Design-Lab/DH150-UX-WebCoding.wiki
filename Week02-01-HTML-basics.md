@@ -19,20 +19,46 @@ The original html was, therefore, for the publication of the newspaper or a book
 
     Part I
     Some Non-human Robots
-    I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. 
+    I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. - Quote from "The Complete Robots" by I. Asimov.
 
 
 But, if you add markups like `<h1>, <h2>, or <p>: `
     
     <h1> Part I </h1>
     <h2> Some Non-human Robots <h2>
-    <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
+    <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. - Quote from "The Complete Robots" by I. Asimov.<p>
 
 The texts will look different:
 
   <h1> Part I </h1>
   <h2> Some Non-human Robots <h2>
-  <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
+  <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. - Quote from "The Complete Robots" by I. Asimov.<p>
+
+---
 
 [This site](http://www.martinrinehart.com/frontend-engineering/engineers/html/html-tag-history.html) shows the list of the tags used from the original html (html1) and how they evolves to upper version of html (currently html5 is latest).
 
+cf. Markdown language is simply put, simplified and easy to use version of html (markup language). It is a quick, flexible, and shorten form of html - and it can process the html code as well. Many documentation tools(?) including this github and jupyter notebook offers markdowns. For those who many want to test and learn markdown in github, [this is the basic markdown syntax](https://www.markdownguide.org/basic-syntax/).
+
+---
+
+2. Activity: simple webpage with text, links, images
+
+Let's apply some formatting and change the text easier to read. What is the main issue when you publish the texts as html? What is the main difference between what you see in the code editor vs. what you see in the browser (.html)?
+
+1) space, new_line (line break) `<br>`, horizontal line `<hr>`
+
+I guess what you may have found it uncomfortable is about spaces -- all the texts are connected without line separator. 
+
+- You can use `<br>` to break the line, make a new line, and move to the front for the next input.
+- `<hr>` can be used as a visual separator between the section, adding a thin line 
+- any consecutive space and tab inputs from the keyboard are considered as one space (and any others will be ignored), if you want to use several spaces, use `&nbsp;` -- I would remember this as nothing-but-s-pace. 
+
+2) hyperlink
+
+
+
+
+4. Semantic structure & accessibility
+5. Activity: # (bypass block, permalink), alt-text
+6. Discussion: decorative images
