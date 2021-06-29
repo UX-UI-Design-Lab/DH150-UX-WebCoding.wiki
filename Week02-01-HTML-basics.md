@@ -289,6 +289,7 @@ Well, what do you think about the random image in header? I can try this way:
       <img src="https://source.unsplash.com/1600x900/?getty,museum" alt="random images from unsplash">
 
 It would reduce the number of errors about alt-text in audit. But... do you think it is informative and necessary? 
+
 ---
 
 ### Discussion: decorative images
