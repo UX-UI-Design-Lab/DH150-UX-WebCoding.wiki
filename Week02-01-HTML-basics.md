@@ -82,18 +82,59 @@ I asked you to upload the screenshot images of the audit -- then, we can find th
 - if your image files are in the same directory, you can replace the last part of file name with the image file name (ex. museum-getty-research-audit.png). and test - https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/museum-getty-research-audit.png >> if it works, this is the url you will test `<img>` code with.
 - for img tag, you will use `src` to put the image url
 - if you want, you can use attribution height and width to adjust the image size
-- because `<img>` tag is not 
+- because image is an independent embedded object (like a horizontal line), it doesn't have open-close wrapping - so you don't need to worry about closing. If you have seen `<img ... />` or `<hr />`, that is for xhtml (extended html). 
 - (FYI: your original repository can be found easily by rearrange the repository and file names -- https://github.com/UX-UI-Design-Lab/DH150-UX-WebCoding/settings/pages)
 
      `<img src="https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/museum-getty-research-audit.png" width="500"> `
-
----
 
 For details of `<img>` tag and the graphic image file format each web browser supports can be found here:
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img
 
 ---
 
-3. Semantic structure & accessibility
-4. Activity: # (bypass block, permalink), alt-text
-5. Discussion: decorative images
+### Semantic structure & accessibility
+
+In html (and other programming languages), it is useful to clearly organize the contents for their structural/functional meaning, so that later others can understand how to use that part of code. The benefits of semantic structure are [cited from MDN](https://developer.mozilla.org/en-US/docs/Glossary/Semantics):
+
+- Search engines will consider its contents as important keywords to influence the page's search rankings (see SEO)
+- Screen readers can use it as a signpost to help visually impaired users navigate a page
+- Finding blocks of meaningful code is significantly easier than searching through endless divs with or without semantic or namespaced classes
+- Suggests to the developer the type of data that will be populated
+- Semantic naming mirrors proper custom element/component naming
+
+It is metaphorically like building a house with information - you will setup your territory and the basic materials, you will use html and the most recent version. Therefore, starting structure will be like this:
+
+     `<!DOCTYPE html>'
+
+It is to inform the browser to present html properly. For more information about DOCTYPE, https://html.spec.whatwg.org/multipage/syntax.html#the-doctype
+
+Then, you will have a big area to build your house, that means `<html> ... </html>` - this is the territory of your house. Everything you want to declare and want to manage should be placed inside of this biggest tag.
+
+You can initiate some places within your house, like some area for administer/management, let's say it is `<head>` office. Every external business should be done here, like business plates/signs, official language in use, links to the external resources to borrow, for example. 
+
+You can also have some room for interior designer or maintenance team, let's call the room `<style>` - sometimes people group this style into head, which can work, but I prefer to have it in separate part (so that part/department can spin-off for their own business easily someday).
+
+And, you may need a place for the functional team, where you put your instruction for virtual assistant (or servant) what to do. In this context, I mean Javascript as instructions for browser's sub_functions (=servants or assistant, not visible but trackable via the dev. tool. Let's call it `<script>`.
+
+Now, you really need a main space to live. This main `<body>` has the contents to be presented.
+
+In sum, the structure, you will always have when you create html file is like this:
+
+'<!DOCTYPE html>
+<html>
+<head> </head>
+<style> </style>
+<body>
+...
+<script> </script>
+</body>
+</html>'
+
+
+---
+
+### Assignment02: # (bypass block, permalink), alt-text
+
+---
+
+### Discussion: decorative images
