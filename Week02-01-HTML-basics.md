@@ -54,7 +54,14 @@ Let's apply some formatting and change the text easier to read. What is the main
  - `<hr>` can be used as a visual separator between the section, adding a thin line 
  - any consecutive space and tab inputs from the keyboard are considered as one space (and any others will be ignored), if you want to use several spaces, use `&nbsp;` -- I would remember this as nothing-but-s-pace. 
 
-#### hyperlink
+#### hyperlink `<a> ... </a>`
+
+We are so accustomed to have hyperlink - use the text to visit a certain page/media/telephone_number/e-mail_address, or anything that can be [url](https://en.wikipedia.org/wiki/URL). a is for anchor, an anchor fixes the location of one or both ends of a link, like a boat anchor fixes the end of an anchor line to the sea floor. Because early days in www, the metaphor from navigation (of the ship) was often used - an ocean of information. 
+
+You will wrap the text up (surround the text with the tag) when you use html tags. 
+
+For details of `<a> ... </a>` tag:
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#href
 
 
 
