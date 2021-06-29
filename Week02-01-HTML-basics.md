@@ -239,8 +239,23 @@ When you want to call this place, you can use `<a href="#" rel="bookmark">` like
 
      <a href="#getty" rel="bookmark"> Museum01: getty </a>
 
+#### rough bypass block, "skip to content" and "back to top"
 
-#### rough bypass block, "skip to contents" and "back to top"
+In the same way, you can put "skip to content" on top and use it to jump to the contents.
+
+     <body>
+       <a href="#main" rel="bookmark"> skip to contents </a>
+       ...
+
+and at the beginning of the content (ex. `<main>`) add that identifier(ID).
+
+       </header>
+
+       <main id="main">
+             [research]<br>
+          ...
+
+Can you make "back to the top" in the similar way?
 
 #### alt text
 
