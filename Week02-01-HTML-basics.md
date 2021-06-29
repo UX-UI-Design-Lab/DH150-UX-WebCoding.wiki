@@ -58,7 +58,17 @@ Let's apply some formatting and change the text easier to read. What is the main
 
 We are so accustomed to have hyperlink - use the text to visit a certain page/media/telephone_number/e-mail_address, or anything that can be [url](https://en.wikipedia.org/wiki/URL). a is for anchor, an anchor fixes the location of one or both ends of a link, like a boat anchor fixes the end of an anchor line to the sea floor. Because early days in www, the metaphor from navigation (of the ship) was often used - an ocean of information. 
 
-You will wrap the text up (surround the text with the tag) when you use html tags. 
+You will wrap the text up (surround the text with the tag) when you use html tags. That means, when you open the tag, like `<a>` then, after the text you want to put the markup, you need to close the tag `</a>`. Using / is the rule to indicate "close" the tag. So, the example of adding hyperlink would be like this.
+
+- First, you will have the text to use as an anchor. It can be anything, from even one_space to the paragraph, or image unless your open-close tag is not mixed up with other open-close tags. 
+- Second, you will have the url of where to visit. It usually starts http:// or https:// - but you can use only the filename when you want to open/connect the local file (which means the current folder/directory/repository where you have your working html file)
+- then, put `<a>` before the text and `</a>` after the text
+- specify where to go inside `<a href="URL">`
+- if you want to open the new site/page in the separate browser window or tab, add another attribution target and set the vale as _blank -- which means `<a href="URL" target="_blank">`
+
+    <a href="http://getty.edu" target="_blank"> Getty Museum Website </a>
+
+
 
 For details of `<a> ... </a>` tag:
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#href
