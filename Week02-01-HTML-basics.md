@@ -195,14 +195,49 @@ When you test it, you cannot notice any visible changes. But this structure will
 
 *Activity02:*
 Once you are done, save the file as activity-week02-02.html and upload it to github repository. 
-Then, using light house, run the audit for accessibility and seo for (1) assignment01.html, (2) activity-week02-1.html, and (3) activity-week02-2.html. What are the difference between them in terms of the scores? Is there anything you find it interesting? Share your scores (with screenshots) and thoughts in CCLE forum.
+Then, using lighthouse in chrome dev. tool, run the audit for accessibility and seo for (1) assignment01.html, (2) activity-week02-1.html, and (3) activity-week02-2.html. What are the difference between them in terms of the scores? Is there anything you find it interesting? Share your scores (with screenshots) and thoughts in CCLE forum.
 
 ---
 
-### Assignment02: # (bypass block, permalink), alt-text
+#### extra: random images
 
+Sometimes you may have a big header - especially when you have logo images and splash video or image. Let's try it for fun.
+
+One of the place you can find a high-resolution images is https://unsplash.com/ -- if you set the keyword properly, you can pull some random images but relevant to the topic. 
+
+- visit https://source.unsplash.com/
+- scroll down to "random search term" copy the url `https://source.unsplash.com/1600x900/?nature,water`
+- place `<img>` in `<header>` - save and test the preview.
+
+     <header>
+         <img src="https://source.unsplash.com/1600x900/?nature,water"><br>
+         Web-accessibility project: XXX <br>
+          ...
+     </header>
+
+- whenever you refresh the page, the image will be changed. 
+- change the keyword as you like, replace "nature,water" with your keywords seperated by comma (,) without any space. (ex. I put getty,museum)
+- test again
+
+---
+
+### Assignment02: # bypass block, permalink, alt-text
+
+For the accessibility, especially for the screen reader, the navigation turns to a linear form - it is unweaving like from the two-dimensional information (from the fabric pulling out the thread). With that reason, what we perceive as the condensed information can be spread out into a long-long-line. The issue is in visual processing, we organize the information and skim and skip the less important details, but in the audio form or linear storytelling, it is hard to foresee the story/structure to come, so that it is hard to skip or fast-forward.
+
+But, once you know the structure and pattern to come, you can take a bypass. For example, the website tends to have heavy nav bar (with lots of menus just for jumping to) - or redundant information on header, and go directly to the main contents. Also, when the content ends, you may not want to review the footer over again - so skip to the top.  
+
+To make it possible, your webpage needs to have an identifier for each location to jump (like a postal address to find the unique place where the person lives). When the fragment of information within the webpage (one html), # (hashtag) is used in the webpage so the browser can scroll down to view this item marked with the specific ID. (cf. # can be used for color code in hex; this should not be confused)
 
 #### understanding ID (#)
+
+You can assign the unique id in HTML by using id attribute like this:
+
+     <section id="getty"> ... </section>
+
+When you want to call this place, you can use `<a href="#" rel="bookmark">` like this:
+
+     <a href="#getty" rel="bookmark"> Museum01: getty </a>
 
 
 #### rough bypass block, "skip to contents" and "back to top"
