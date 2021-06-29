@@ -178,8 +178,9 @@ So, let's organize the html code of activity-week02-1.html by this sectional sem
                   2) website name, url (paste), SEO score (00)<br>
                 </article>
               </section>
-
-              <section> some analysis </section>
+             </main>
+              
+             <section> some analysis statements </section>
 
              <footer> YOUR NAME&copy; 2021 | contact <a href="mailto:someone@gmail.com"> someone@gmail.com </a>
 
