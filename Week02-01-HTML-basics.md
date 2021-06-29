@@ -209,11 +209,11 @@ One of the place you can find a high-resolution images is https://unsplash.com/ 
 - scroll down to "random search term" copy the url `https://source.unsplash.com/1600x900/?nature,water`
 - place `<img>` in `<header>` - save and test the preview.
 
-     <header>
-         <img src="https://source.unsplash.com/1600x900/?nature,water"><br>
-         Web-accessibility project: XXX <br>
+        <header>
+              <img src="https://source.unsplash.com/1600x900/?nature,water"><br>
+              Web-accessibility project: XXX <br>
           ...
-     </header>
+        </header>
 
 - whenever you refresh the page, the image will be changed. 
 - change the keyword as you like, replace "nature,water" with your keywords seperated by comma (,) without any space. (ex. I put getty,museum)
