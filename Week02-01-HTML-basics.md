@@ -1,13 +1,13 @@
 Objectives:
 1. Introduction to HTML (markup language vs. markdown)
 2. Activity: simple webpage with text, links, images
-4. Semantic structure & accessibility
-5. Activity: # (bypass block, permalink), alt-text
-6. Discussion: decorative images
+3. Semantic structure & accessibility
+4. Activity: # (bypass block, permalink), alt-text
+5. Discussion: decorative images
 
 
 ---
-1. Introduction to HTML
+### Introduction to HTML
 
 HTML is, as you know, a hyper text markup language. What it means by markup in this context is close to a print-markup (=the process or result of correcting text in preparation for printing). You will make the text ready to publish internet by using special markups. As you can guess, the html was a dream of writers and publishers - to share the document through new media (= computer) between the readers and between the contents. It is adding additional information or quoting the contents - ultimately make the story richer with non-linear structure. Two stories you may want to check about the origin of hypertext - Ted Nelson's long project Xanadu, and CERN's development of WWW.
 
@@ -42,11 +42,11 @@ cf. Markdown language is simply put, simplified and easy to use version of html 
 
 ---
 
-2. Activity: simple webpage with text, links, images
+### Activity: simple webpage with text, links, images
 
 Let's apply some formatting and change the text easier to read. What is the main issue when you publish the texts as html? What is the main difference between what you see in the code editor vs. what you see in the browser (.html)?
 
- 1) space, new_line (line break) `<br>`, horizontal line `<hr>`
+#### space, new_line (line break) `<br>`, horizontal line `<hr>`
 
  I guess what you may have found it uncomfortable is about spaces -- all the texts are connected without line separator. 
 
@@ -54,11 +54,11 @@ Let's apply some formatting and change the text easier to read. What is the main
  - `<hr>` can be used as a visual separator between the section, adding a thin line 
  - any consecutive space and tab inputs from the keyboard are considered as one space (and any others will be ignored), if you want to use several spaces, use `&nbsp;` -- I would remember this as nothing-but-s-pace. 
 
- 2) hyperlink
+#### hyperlink
 
 
 
 
-4. Semantic structure & accessibility
-5. Activity: # (bypass block, permalink), alt-text
-6. Discussion: decorative images
+3. Semantic structure & accessibility
+4. Activity: # (bypass block, permalink), alt-text
+5. Discussion: decorative images
