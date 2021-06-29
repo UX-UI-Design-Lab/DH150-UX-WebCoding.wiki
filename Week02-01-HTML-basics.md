@@ -71,7 +71,7 @@ You will wrap the text up (surround the text with the tag) when you use html tag
 For details of `<a> ... </a>` tag:
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#href
 
-### Images `<img>`
+#### Images `<img>`
 
 Let's add some nice pictures too. This time, the screenshots of the audits.  You can use `<img>` tag for now. 
 
@@ -89,6 +89,10 @@ I asked you to upload the screenshot images of the audit -- then, we can find th
 
 For details of `<img>` tag and the graphic image file format each web browser supports can be found here:
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img
+
+---
+
+Activity01: Revise your assignment01 by adding `<br>` or `<hr>`, hyperlinks with `<a>`, and screenshot images by using `<img>`. Save your html as activity-week02-1.html and upload it to your github repository (= the same repository as assignment01.html, so you can find the url easily). Find the URL and share it via CCLE forum.
 
 ---
 
@@ -138,7 +142,47 @@ We want to focus on the content sectioning this week and may explore some more a
 
 If you recall how books or newspapers are organized by sections, you can easily grasp the idea of this semantic structure. The news paper has a big headline and some other secondary headline in front with some introductory paragraph. Let's think it as `<main>` of the contents - the most important and relevant information of the day (or the book). There can be some `<section>` -s in side of main - or if the contents is irrelevant to the main event, there can be some other `<section>` -s following. Each `<section>` may have several `<article>`-s. For example, today's headline (`<main>`) in NPR is the Miami-Surfside-condo-collapse. But there is no rigid structure/rule how you should organize the relationship between `<main>`, `<section>`, or `<article>`. It is up to the information architect, content strategist, or someone in charge ("chief editor") who make a decision which one can be pulled up as the important thing to show. 
 
+So, let's organize the html code of activity-week02-1.html. It may look like this (yours would have more contents).
 
+     <!DOCTYPE html>
+          <html>
+          <head> </head>
+          <style> </style>
+          <body>
+
+            <header>
+              Web-accessibility project: XXX <br>
+              DH150, 2021 summar<br>
+              assignment01: setup and notes<br>
+              <br>
+              Awesome Student Name<br>
+              <br>
+              [short description]<br>
+              This project is to test and improve a web-accessibility of the museums.<br>
+              <br>
+            </header>
+
+            <main>
+              [research]<br>
+              I found these museum websites are interesting to investigate. I used Chrome Development tool lighthouse to diagnose the accessibility and SEO score of those websites. <br><br>
+
+              <section>
+                <article>
+                  1) <img src="https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/museum-getty-research-audit.png" width=800><br>
+                  Getty Museum Research, <a href="https://www.getty.edu/research/tools/" target="_blank"> https://www.getty.edu/research/tools/ </a>, Accessibility (79), SEO (82)<br>
+                </article>
+
+                <article>
+                  2) website name, url (paste), SEO score (00)<br>
+                </article>
+              </section>
+
+              <section> some analysis </section>
+
+          <script> </script>
+
+          </body>
+          </html>
 
 ---
 
