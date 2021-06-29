@@ -22,13 +22,14 @@ The original html was, therefore, for the publication of the newspaper or a book
     I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. 
 
 
-But, 
+But, if you add markups like <h1>, <h2>, or <p>:
     
     <h1> Part I </h1>
     <h2> Some Non-human Robots <h2>
     <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
 
+The texts will look different:
 
-<h1> Part I </h1>
-<h2> Some Non-human Robots <h2>
-<p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
+  <h1> Part I </h1>
+  <h2> Some Non-human Robots <h2>
+  <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
