@@ -189,9 +189,18 @@ So, let's organize the html code of activity-week02-1.html by this sectional sem
           </body>
           </html>
 
+When you test it, you cannot notice any visible changes. But this structure will help you to add the hidden codes for accessibility and SEO. 
+
 ---
 
 ### Assignment02: # (bypass block, permalink), alt-text
+
+#### understanding ID (#)
+
+#### rough bypass block, "skip to contents" and "back to top"
+
+#### alt text
+
 
 ---
 
