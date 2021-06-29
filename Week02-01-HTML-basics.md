@@ -15,13 +15,20 @@ HTML is, as you know, a hyper text markup language. What it means by markup in t
 
 [Short History of HTML/HTTP/WWW by Berners-Lee](https://www.w3.org/People/Berners-Lee/ShortHistory.html)
 
-The original html was, therefore, for the publication of the newspaper or a book online. Basically, for example, you may want to make a title bigger than the other plain text. 
+The original html was, therefore, for the publication of the newspaper or a book online. Basically, you may want to make a title bigger than the other plain text. For example, the texts in the below look pretty similar as a text itself.
 
     Part I
     Some Non-human Robots
     I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. 
 
 
-
+But, 
     
+    <h1> Part I </h1>
+    <h2> Some Non-human Robots <h2>
+    <p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
 
+
+<h1> Part I </h1>
+<h2> Some Non-human Robots <h2>
+<p> I am not having the robot stories appears ini the order ini which they were written. Rather I am grouping them by the nature of the contents. In this first division, for instance, I deal with robots that have a non-human shape - a dog, an automobile, a box. Why not? The industrial robots that have come into existence in reality are non-human ini appearance. <p>
