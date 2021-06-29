@@ -46,15 +46,15 @@ cf. Markdown language is simply put, simplified and easy to use version of html 
 
 Let's apply some formatting and change the text easier to read. What is the main issue when you publish the texts as html? What is the main difference between what you see in the code editor vs. what you see in the browser (.html)?
 
-1) space, new_line (line break) `<br>`, horizontal line `<hr>`
+ 1) space, new_line (line break) `<br>`, horizontal line `<hr>`
 
-I guess what you may have found it uncomfortable is about spaces -- all the texts are connected without line separator. 
+ I guess what you may have found it uncomfortable is about spaces -- all the texts are connected without line separator. 
 
-- You can use `<br>` to break the line, make a new line, and move to the front for the next input.
-- `<hr>` can be used as a visual separator between the section, adding a thin line 
-- any consecutive space and tab inputs from the keyboard are considered as one space (and any others will be ignored), if you want to use several spaces, use `&nbsp;` -- I would remember this as nothing-but-s-pace. 
+ - You can use `<br>` to break the line, make a new line, and move to the front for the next input.
+ - `<hr>` can be used as a visual separator between the section, adding a thin line 
+ - any consecutive space and tab inputs from the keyboard are considered as one space (and any others will be ignored), if you want to use several spaces, use `&nbsp;` -- I would remember this as nothing-but-s-pace. 
 
-2) hyperlink
+ 2) hyperlink
 
 
 
