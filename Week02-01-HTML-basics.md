@@ -120,15 +120,15 @@ Now, you really need a main space to live. This main `<body>` has the contents t
 
 In sum, the structure, you will always have when you create html file is like this:
 
-'<!DOCTYPE html>
-<html>
-<head> </head>
-<style> </style>
-<body>
-...
-<script> </script>
-</body>
-</html>'
+     <!DOCTYPE html>
+          <html>
+               <head> </head>
+               <style> </style>
+               <body>
+               ...
+               <script> </script>
+               </body>
+          </html>'
 
 
 ---
