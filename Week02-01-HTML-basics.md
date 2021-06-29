@@ -130,6 +130,15 @@ In sum, the structure, you will always have when you create html file is like th
                </body>
           </html>'
 
+Depending on how thoroughly you want to organize the contents, you can use these [basic semantic html elements] elements(https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+
+We want to focus on the content sectioning this week and may explore some more about text semantics next week along with CSS (styling). 
+
+---
+
+If you recall how books or newspapers are organized by sections, you can easily grasp the idea of this semantic structure. The news paper has a big headline and some other secondary headline in front with some introductory paragraph. Let's think it as `<main>` of the contents - the most important and relevant information of the day (or the book). There can be some `<section>` -s in side of main - or if the contents is irrelevant to the main event, there can be some other `<section>` -s following. Each `<section>` may have several `<article>`-s. For example, today's headline (`<main>`) in NPR is the Miami-Surfside-condo-collapse. But there is no rigid structure/rule how you should organize the relationship between `<main>`, `<section>`, or `<article>`. It is up to the information architect, content strategist, or someone in charge ("chief editor") who make a decision which one can be pulled up as the important thing to show. 
+
+
 
 ---
 
