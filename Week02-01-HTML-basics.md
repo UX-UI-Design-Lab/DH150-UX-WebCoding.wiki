@@ -193,9 +193,17 @@ When you test it, you cannot notice any visible changes. But this structure will
 
 ---
 
+*Activity02:*
+Once you are done, save the file as activity-week02-02.html and upload it to github repository. 
+Then, using light house, run the audit for accessibility and seo for (1) assignment01.html, (2) activity-week02-1.html, and (3) activity-week02-2.html. What are the difference between them in terms of the scores? Is there anything you find it interesting? Share your scores (with screenshots) and thoughts in CCLE forum.
+
+---
+
 ### Assignment02: # (bypass block, permalink), alt-text
 
+
 #### understanding ID (#)
+
 
 #### rough bypass block, "skip to contents" and "back to top"
 
