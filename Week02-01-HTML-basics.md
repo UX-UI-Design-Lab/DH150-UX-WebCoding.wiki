@@ -3,7 +3,7 @@ Objectives:
 2. Activity: simple webpage with text, links, images
 4. Semantic structure & accessibility
 5. Activity: # (bypass block, permalink), alt-text
-6. Discussion: hypertext
+6. Discussion: decorative images
 
 
 ---
