@@ -66,7 +66,7 @@ You will wrap the text up (surround the text with the tag) when you use html tag
 - specify where to go inside `<a href="URL">`
 - if you want to open the new site/page in the separate browser window or tab, add another attribution target and set the vale as _blank -- which means `<a href="URL" target="_blank">`
 
-    <a href="http://getty.edu" target="_blank"> Getty Museum Website </a>
+     `<a href="http://getty.edu" target="_blank"> Getty Museum Website </a>`
 
 
 
