@@ -85,7 +85,7 @@ I asked you to upload the screenshot images of the audit -- then, we can find th
 - because image is an independent embedded object (like a horizontal line), it doesn't have open-close wrapping - so you don't need to worry about closing. If you have seen `<img ... />` or `<hr />`, that is for xhtml (extended html). 
 - (FYI: your original repository can be found easily by rearrange the repository and file names -- https://github.com/UX-UI-Design-Lab/DH150-UX-WebCoding/settings/pages)
 
-     `<img src="https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/museum-getty-research-audit.png" width="500"> `
+       <img src="https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/museum-getty-research-audit.png" width="500">
 
 For details of `<img>` tag and the graphic image file format each web browser supports can be found here:
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img
@@ -108,7 +108,7 @@ In html (and other programming languages), it is useful to clearly organize the 
 
 It is metaphorically like building a house with information - you will setup your territory and the basic materials, you will use html and the most recent version. Therefore, starting structure will be like this:
 
-     `<!DOCTYPE html>'
+      <!DOCTYPE html>
 
 It is to inform the browser to present html properly. For more information about DOCTYPE, https://html.spec.whatwg.org/multipage/syntax.html#the-doctype
 
