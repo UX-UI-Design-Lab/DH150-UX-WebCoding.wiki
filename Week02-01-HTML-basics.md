@@ -244,7 +244,7 @@ When you want to call this place, you can use `<a href="#" rel="bookmark">` like
 In the same way, you can put "skip to content" on top and use it to jump to the contents.
 
      <body>
-       <a href="#main" rel="bookmark"> skip to contents </a>
+       <a href="#main"> skip to contents </a>
        ...
 
 and at the beginning of the content (ex. `<main>`) add that identifier(ID).
@@ -255,11 +255,48 @@ and at the beginning of the content (ex. `<main>`) add that identifier(ID).
              [research]<br>
           ...
 
-Can you make "back to the top" in the similar way?
+Q: Can you make "back to the top" in the similar way?
+
+Try light-house audit again, can you see any changes?
+We can work more on the bypass blocks or this "skip" buttons/link when we work on styling (so hide when it is not focused). 
+
+Where the identifier is, you can make it as a perma-link. (but it is obviously calling itself)
+
+       <main id="main"><a href="#main" rel="bookmark">#</a>
+
+You can also add the title of the link (so people know where they would be directed to). 
+
+       <main id="main"><a href="#main" rel="bookmark" title="main museum analysis">#</a>
+
+#### headings
+
+It is always helpful to distinguish the heading/title from the normal content. You can use `<h1>` for the biggest heading/title, and  `<h2>` for the next biggest, and `<h3>` for the next biggest .. and so on till `<h6>` -- normally (and sometimes may not) `<h3>` is the similar size but bold to the default font-size (16px); `<h5>` and `<h6>` is used for captions or footnotes. 
+
+Try to wrap the title/heading text with any size of heading, h1, h2, h3, h4, h5, h6 - don't forget to close the tag like `<h1> ... </h1>` 
+
+Upload the saved file -- and conduct the audit again if anything improved.
+
+(and you might be curious what `<title>` is about in the error message -- any idea?)
 
 #### alt text
 
+The next information you can add on is about the image. Simply put, when the contents is spread out, it uses only text. the images and other media is very likely skipped unless you have text-form information along with it. That additional text that would added on the image description is "alt-text". You can put the description of the image in alt attribute in `<img>`.
 
+      <img src="https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/museum-getty-research-audit.png" alt="getty research site accessibility score is 79 and seo score is 82"><br>
+
+Well, what do you think about the random image in header? I can try this way:
+
+      <img src="https://source.unsplash.com/1600x900/?getty,museum" alt="random images from unsplash">
+
+It would reduce the number of errors about alt-text in audit. But... do you think it is informative and necessary? 
 ---
 
 ### Discussion: decorative images
+
+So, we will have a short time (either discussion or debate) about the usage of the images in webdesign. There are so many websites that have the images just for decoration. Do we really need to use images just to give a good impression (ex. smiling consumers, peaceful nature ... for the financial service webpage)? Do we need to describe such decorative images to make the long-long linear story even longer? How detailed should we need to describe about the image, decorative vs. informative? What is good if we have such (decorative or informative) images? And what would you recommend to the ui/communication designers about the usage of images?
+
+This would be activity03 - share your team's argument on CCLE. 
+
+---
+
+NEXT: accessibility manual audits and advance topics of html (and friends and relatives of html).
