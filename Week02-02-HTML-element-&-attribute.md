@@ -11,7 +11,10 @@ Objectives:
 Now we get a bit familiar to html tags, let's try more. I will start with the semantic structure from the top and briefly cover the elements that are used in that context. It is useful to know what kind of html structure behind what you see on the website. For example, this getty research site has, nav, header (logo), side-menu(left), main contents, side-menu(right), and footer. 
 
 <table>
-<tr> <td> some </td> <td> thing </td> </tr>
+<tr> 
+<td> <img src="https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/getty-research-top.png" width="300px"></td> 
+<td> <img src="https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/getty-research-top.png" width="300px"> </td> 
+</tr>
 </table>
 
 
