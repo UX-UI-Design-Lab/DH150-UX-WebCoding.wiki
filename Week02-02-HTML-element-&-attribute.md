@@ -12,8 +12,8 @@ Now we get a bit familiar to html tags, let's try more. I will start with the se
 
 <table>
 <tr> 
-<td> <img src="https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/getty-research-top.png" width="300px"></td> 
-<td> <img src="https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/getty-research-top.png" width="300px"> </td> 
+<td> <img src="https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/Getty-research-top.png" width="300px"></td> 
+<td> <img src="https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/Getty-research-bottom.png" width="300px"> </td> 
 </tr>
 </table>
 
