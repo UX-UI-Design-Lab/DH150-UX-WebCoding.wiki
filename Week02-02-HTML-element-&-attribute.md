@@ -40,19 +40,30 @@ The table allows you to organize the information by 2-dimensional space. It is v
           </tr>
      </table>
 
+But you may want to add more tags to make the table accessible. For that case, please check here: https://www.w3.org/WAI/tutorials/tables/
+
 Another useful element to group the supplementary information together is `<figure>`. For example, the image can be presented with the captions, and figure can include the `<figcaption>` for the caption and the main image.
 
-     <figure  >
+     <figure>
          <figcaption>G3: SpaceBear sales volume</figcaption>
          <img src="…" alt="SpaceBear sales diagram, showing the huge success in Q4" longdesc="…">
          <a href="…">Long Description</a>
      </figure>
 
-#### item* attribute (schema.org)
+#### item* attribute (microdata - schema.org)
+
+This meta data set (microdata) is designed and developed to add contents additional contextual meanings. You can add extra information about the item, its [type and properties.](https://schema.org/docs/full.html) It is not very active yet, most browsers don't support - but at least for the search engines, it is machine-understandable version of information. 
+
+https://schema.org/docs/gs.html
+
+https://en.wikipedia.org/wiki/Microdata_(HTML)
+
 
 #### `<div>` and `<span>` and `<p>`
 
-move forward to css(styling).
+There are some tags used only for wrapping the contents (so, let's say, it is like a transparent-see-through- plastic bag). `<div>` is used for block (bulk of elements) for almost every kind of situation for grouping. `<span>` is, however, for fragment of text that you want to isolate from the others within the line. They are often used to apply distinguished style. We will test those `<div>` and `<span>` when we move forward to css(styling).
+
+`<p>` is for paragraph - a block of text. It is supposed to be a text paragraph, so some browsers do not like to mix up with list `<li>` within `<p>`.
 
 ---
 
@@ -64,11 +75,28 @@ Guest Lecturer: Grace Zhu
 
 activity: tab-index + screen-reader toward manual testing
 
+It is your turn to test the museum site you choose. First, use only tab and try to navigate the site. Is there anything you feel not so comfortable with? Like, can you clearly see where you are (focus)? Can you access the major information you should be able to interact with? Do you think the order is reasonable? 
+
+Next, install and turn on the screen-reader (ex. chrome screen-reader) -- and try the tabbing. How much properly do you think the screenreader can read out loud the information you need to know? How would you like to improve?
+
+You don't need to submit anything but leave a note for your project documentation. 
+
+[chrome screenreader extension](https://chrome.google.com/webstore/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn?hl=en)
+
 ---
 
 ### ARIA attribute
 
+This video by Leonie Watson is great introduction
+![![]](https://youtu.be/qdB8SRhqvFc)
+
 We will preview a bit of ARIA, mostly concepts to understand the magic behind the scene (of screen reader). But the details with learn-by-doing will come later when we cover javascript.
+
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA
+
+ARIA (Accessible Rich Internet Applications) is a set of attributes to help you to make the web content accessible. 
+
+
 
 ---
 
