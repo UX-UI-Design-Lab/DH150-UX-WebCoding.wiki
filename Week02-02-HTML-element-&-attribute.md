@@ -50,14 +50,6 @@ Another useful element to group the supplementary information together is `<figu
          <a href="…">Long Description</a>
      </figure>
 
-#### item* attribute (microdata - schema.org)
-
-This meta data set (microdata) is designed and developed to add contents additional contextual meanings. You can add extra information about the item, its [type and properties.](https://schema.org/docs/full.html) It is not very active yet, most browsers don't support - but at least for the search engines, it is machine-understandable version of information. 
-
-https://schema.org/docs/gs.html
-
-https://en.wikipedia.org/wiki/Microdata_(HTML)
-
 
 #### `<div>` and `<span>` and `<p>`
 
@@ -108,6 +100,16 @@ https://www.w3.org/TR/wai-aria-1.1/#state_prop_def
 tabindex is used to make the element focusable. When set to 0, the element becomes focusable by keyboard and script. When set to -1, the element becomes focusable by script, but it does not become part of the keyboard focus order.
 
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_JavaScript_widgets#using_tabindex
+
+---
+
+#### item* attribute (microdata - schema.org)
+
+This meta data set (microdata) is designed and developed to add contents additional contextual meanings. You can add extra information about the item, its [type and properties.](https://schema.org/docs/full.html) It is not very active yet, most browsers don't support - but at least for the search engines, it is machine-understandable version of information. 
+
+https://schema.org/docs/gs.html
+
+https://en.wikipedia.org/wiki/Microdata_(HTML)
 
 ---
 
