@@ -1,12 +1,12 @@
 Objectives:
 1. understand html elements and attribute
 2. activity: accessibility audit (automated testing, screen-reader, manual testing)
-3. ARIA + tabinidex attribute 
+3. ARIA + tabindex attribute 
 4. (advanced: concepts of xml, json) vs. xhtml
 
 ---
 
-### html elements and their attribute
+### html elements and their attributes
 
 Now we get a bit familiar to html tags, let's try more. I will start with the semantic structure from the top and briefly cover the elements that are used in that context. It is useful to know what kind of html structure behind what you see on the website. For example, this getty research site has, nav, header (logo), side-menu(left), main contents, side-menu(right), and footer. 
 
