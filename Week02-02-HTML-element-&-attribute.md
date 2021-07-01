@@ -24,12 +24,14 @@ If you use inspect > Elements, you can see the black menu bar (Exhibitions & Eve
 You can use ordered list `<ol>` for numbered list. Definition list `<dl>` is the specific cases when you want to provide a term `<dt>` with a description `<dd>` 
 
 https://accessibility.oregonstate.edu/lists
+
 https://www.w3.org/TR/WCAG20-TECHS/H40.html
+
 https://www.w3.org/WAI/tutorials/page-structure/content/
 
 #### table, figure
 
-The table allows you to organize the information by 2-dimensional space. It is very visually oriented metaphor, because for the web-accessibility, or if you want to understand the information by listening (ex. Alexa, read the table ini the document), the information needs to be spread out into linear form (either following row - horizontal or column - vertical). Calendar is also the form of table, which we need to improve in terms of accessibility. so, keep in mind that weakness of tabulated data. I used table 
+The table allows you to organize the information by 2-dimensional space. It is very visually oriented metaphor, because for the web-accessibility, or if you want to understand the information by listening (ex. Alexa, read the table ini the document), the information needs to be spread out into linear form (either following row - horizontal or column - vertical). Calendar is also the form of table, which we need to improve in terms of accessibility. so, keep in mind that weakness of tabulated data. I used a table to show the image in two columns above.
 
      <table>
           <tr> 
@@ -38,9 +40,17 @@ The table allows you to organize the information by 2-dimensional space. It is v
           </tr>
      </table>
 
+Another useful element to group the supplementary information together is `<figure>`. For example, the image can be presented with the captions, and figure can include the `<figcaption>` for the caption and the main image.
+
+     <figure  >
+         <figcaption>G3: SpaceBear sales volume</figcaption>
+         <img src="…" alt="SpaceBear sales diagram, showing the huge success in Q4" longdesc="…">
+         <a href="…">Long Description</a>
+     </figure>
+
 #### item* attribute (schema.org)
 
-#### `<div>` and `<span>` 
+#### `<div>` and `<span>` and `<p>`
 
 move forward to css(styling).
 
