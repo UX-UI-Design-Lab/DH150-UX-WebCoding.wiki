@@ -1,8 +1,8 @@
 Objectives:
 1. understand html elements and attribute
 2. activity: accessibility audit (automated testing, screen-reader, manual testing)
-3. ARIA attribute
-4. (advanced: concepts of xml, json, schema.org)
+3. ARIA + tabinidex attribute 
+4. (advanced: concepts of xml, json) vs. xhtml
 
 ---
 
