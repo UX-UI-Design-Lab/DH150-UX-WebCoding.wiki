@@ -111,6 +111,18 @@ https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_Ja
 
 ---
 
-### (advanced: concepts of xml, json)
+### (advanced: concepts of xml, xhtml, json)
 
-What is, then, xml or json? When do we need them, for what? I hope some of you can help me to show the example you worked with, if you are familiar with them. 
+What is, then, xml, xhtml, or json? When do we need them, for what? I hope some of you can help me to show the example you worked with, if you are familiar with them. 
+
+- XHTML is a stricter, more XML-based version of HTML. You need to close even for the empty element like `<br />`
+- JSON is a text format for storing and transporting data >> ex. https://developer.nytimes.com/docs/books-product/1/overview
+- XML was designed to store and transport data. >> ex. https://documenter.getpostman.com/view/3597797/RzfiFnvW
+
+https://www.w3schools.com/xml/default.asp
+
+https://www.w3schools.com/js/js_json_intro.asp
+
+https://github.com/public-apis/public-apis
+
+
