@@ -93,12 +93,24 @@ We will preview a bit of ARIA, mostly concepts to understand the magic behind th
 
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA
 
-ARIA (Accessible Rich Internet Applications) is a set of attributes to help you to make the web content accessible. 
+ARIA (Accessible Rich Internet Applications) is a set of attributes to help you to make the web content accessible. These are what you can do with ARIA: 
 
+- role change: reassign a new role for the (old version without semantics) element
+- visibility change: update information for a visually hidden item
+- state change: update status information (ex. check box, if it is checked or not)
 
+https://www.w3.org/TR/wai-aria-1.1/#state_prop_def
+
+---
+
+### keyboard-navigation: tabindex attribute
+
+tabindex is used to make the element focusable. When set to 0, the element becomes focusable by keyboard and script. When set to -1, the element becomes focusable by script, but it does not become part of the keyboard focus order.
+
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_JavaScript_widgets#using_tabindex
 
 ---
 
 ### (advanced: concepts of xml, json)
 
-What is then, xml or json? When do we need them, for what? I hope some of you can help me to show the example you worked with, if you are familiar with them. 
+What is, then, xml or json? When do we need them, for what? I hope some of you can help me to show the example you worked with, if you are familiar with them. 
