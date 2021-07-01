@@ -87,8 +87,7 @@ You don't need to submit anything but leave a note for your project documentatio
 
 ### ARIA attribute
 
-This video by Leonie Watson is great introduction
-![![]](https://youtu.be/qdB8SRhqvFc)
+[![video by Leonie Watson](https://img.youtube.com/vi/qdB8SRhqvFc/0.jpg)]({https://youtu.be/qdB8SRhqvFc} "This video by Leonie Watson is great introduction")
 
 We will preview a bit of ARIA, mostly concepts to understand the magic behind the scene (of screen reader). But the details with learn-by-doing will come later when we cover javascript.
 
