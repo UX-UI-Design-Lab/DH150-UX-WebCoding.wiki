@@ -19,7 +19,7 @@ Now we get a bit familiar to html tags, let's try more. I will start with the se
 
 #### list for `<nav>`
 
-If you use inspect > Elements, you can see the black menu bar (Exhibitions & Events, Special Collections, ...) has id="smoothmenu1" (and class ="ddsmoothmenu", we will learn about class next week). Inside of that `<div id="smoothmenu1" ...>` you can see '<ul>' and many `<li>` ... `</li>` -s. This structure is a list - and you can use it for bulleted list (= ul means [unordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul)). Many recent menus that may have submenu with drop-down list have this tags. 
+If you use inspect > Elements, you can see the black menu bar (Exhibitions & Events, Special Collections, ...) has id="smoothmenu1" (and class ="ddsmoothmenu", we will learn about class next week). Inside of that `<div id="smoothmenu1" ...>`, you can see '<ul>' and many `<li>` and `</li>`. This structure is a list - and you can use it for bulleted list (= ul means [unordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul)). Many recent menus that may have submenu with drop-down list have this tags. 
 
 You can use ordered list `<ol>` for numbered list. Definition list `<dl>` is the specific cases when you want to provide a term `<dt>` with a description `<dd>` 
 
