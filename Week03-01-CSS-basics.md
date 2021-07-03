@@ -14,13 +14,29 @@ The remaining term "cascading" is related to the internal rule how to prioritize
 
 Though in-line style code is powerful and directly impacts on the element, it has some limitations. It is using style attribute of html, so the style code is only for that element. If you want to reuse that style, the best way is to copy and paste over again. If you feel that "okay, copy-paste is easy!", but if the changes over again and you need to copy-paste every time such minor changes happen through thousand lines, it is not "easy". Especially when you cannot remember all the elements you applied a certain style and forgot to apply the changes to some elements, that process feels so inefficient at the end. In sum, for the reusability and maintenance of style, people developed how to separate styling from the html (structure). -- later it was helpful to separate the interactivity from the code. (but in old version, you can find that all-things-are-mixed-up kind of code: ex. `<h1 style="color:red" onclick= "getElementById('demo').innerHTML = Date()>` 
 
-In this course, we will write internal css code mainly and organize/maintenance css codes inside `<sytle>` of the current working .html
+In this course, we will write "internal" css codes and organize/maintenance css codes inside `<style>` of the current working .html
 
 ---
 
-So, in short, css code is mostly add-on styling to "the" html element. You need to pick the html part/element to apply the style. (cf. you can add something via css code -- advanced one).
+CSS is mostly add-on styling to "the" html element. You need to pick the html part/element to apply the style. (cf. you can add some contents to html via css code -- advanced one).
 
-First, you can pick any tag
+- First, you need to have the html, something marked up with html tag in `<body>`
+- You will select the tag you want to change its style.
+- in `<style>`, you will set up the instruction about what you want to re-style, and how to.
+
+I would like to start with the empty box with `<div>`because it is clear to demonstrate the styles.
+
+In the code editor, I will start a new file; write a basic semantics; and save it as .html
+
+     <html>
+        <head> </head>
+          <style> </style>
+          <body>
+          
+          <script> </script>
+          </body>
+     </html>
+
 
 
 ---
