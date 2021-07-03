@@ -12,7 +12,15 @@ It is so exciting to start our styling with css. CSS refers to "Cascading Style 
 
 The remaining term "cascading" is related to the internal rule how to prioritize which style-code will be applied at the end (because, as you know, in terms of fashion, many will want to comment/suggest/force a certain things and vary frequently you need to deal with which one you need to listen and follow). "Cascading" will take the rule that the last come will be served - whatever style code updates found latest/closest to the element will be applied. For example, you can add css code in several ways, 1) by external css file (and `<link>` to the current file in `<head>`>; 2) by internal css code in `<style>`; 3) by in-line css code directly hard-wired into the html tag like `<h1 style="color:red">`. In this case, in-line css code will applied; if there is no inline style, then internal css code in `<style>`; then the external css code. But, the easiest way to understand cascading is, suppose that you paint the wall -- first the constructor painted in white by default (external css); and the previous owner of the house painted in red (internal); but as a current resident, you want the blue wall so painted it blue (in-line). So, blue wins and the last style of the wall is presented as blue. I will show you the example during the class demo.
 
+Though in-line style code is powerful and directly impacts on the element, it has some limitations. It is using style attribute of html, so the style code is only for that element. If you want to reuse that style, the best way is to copy and paste over again. If you feel that "okay, copy-paste is easy!", but if the changes over again and you need to copy-paste every time such minor changes happen through thousand lines, it is not "easy". Especially when you cannot remember all the elements you applied a certain style and forgot to apply the changes to some elements, that process feels so inefficient at the end. In sum, for the reusability and maintenance of style, people developed how to separate styling from the html (structure). -- later it was helpful to separate the interactivity from the code. (but in old version, you can find that all-things-are-mixed-up kind of code: ex. `<h1 style="color:red" onclick="getElementById('demo').innerHTML = Date()>` 
 
+
+
+---
+
+So, in short, css code is mostly add-on styling to "the" html element. You need to pick the html part/element to apply the style. (cf. you can add something via css code -- advanced one).
+
+First, you can pick any tag
 
 
 ---
