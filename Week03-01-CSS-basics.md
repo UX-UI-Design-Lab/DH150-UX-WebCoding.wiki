@@ -91,6 +91,24 @@ But, it is not yet visible, because it doesn't have size (too small as almost no
           </body>
      </html>
 
+Disappointingly, it is not shown yet because there is no height (so it is too thin to be visible). 
+
+ <html>
+      <head> </head>
+      <style> 
+           div {
+                background: red;
+                width: 100px;
+                height: 100px;    
+           }
+      </style>
+      <body>
+           <div> </div>
+      <script> </script>
+      </body>
+ </html>
+
+Now you will see the red box when you preview the code (cmd+i).
 
 
 
