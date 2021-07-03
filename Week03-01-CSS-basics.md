@@ -60,13 +60,29 @@ But, first of all, background of what? You need to select the element you want t
           background: red;
      }
 
-and you will put this code in `<style>` like this:
+and you will put this block of code in `<style>` like this:
 
      <html>
           <head> </head>
           <style> 
                div {
                     background: red;
+               }
+          </style>
+          <body>
+               <div> </div>
+          <script> </script>
+          </body>
+     </html>
+
+But, it is not yet visible, because it doesn't have size (too small as almost nothing). Let's make it bigger. I will say 100px per width and height. You will say that, "also when you open div style properties, find width and set as 100px" like `width: 100px;`
+
+     <html>
+          <head> </head>
+          <style> 
+               div {
+                    background: red;
+                    width: 100px;
                }
           </style>
           <body>
