@@ -24,18 +24,57 @@ CSS is mostly add-on styling to "the" html element. You need to pick the html pa
 - You will select the tag you want to change its style.
 - in `<style>`, you will set up the instruction about what you want to re-style, and how to.
 
-I would like to start with the empty box with `<div>`because it is clear to demonstrate the styles.
+I would like to start with the empty box with `<div>` because it is clearer to demonstrate the visual styles with.
 
 In the code editor, I will start a new file; write a basic semantics; and save it as .html
 
      <html>
-        <head> </head>
+          <head> </head>
           <style> </style>
           <body>
           
           <script> </script>
           </body>
      </html>
+
+Let's have a box. I will use `<div>`
+
+     <html>
+          <head> </head>
+          <style> </style>
+          <body>
+               <div> </div>
+          <script> </script>
+          </body>
+     </html>
+
+Well, when you test the preview, you won't see anything -- guess the reason why?
+
+Because the empty `<div>` is actually not a box (which is assumed to have some shape/structure) but a transparent plastic bag (or more like a shrink kitchen wrap). Without contents, it doesn't have any presence. To show it, we need to make it as a structure - by assigning a size (width = 100px and height = 100px). And it is still invisible, because it is transparent. So, let's paint it, maybe in red. Now, you need to write something like, "I would like to change the background color of div as red". This time, background is a css property you can change and red is the value you want to assign to that background property. The internal css syntax will be like this.
+
+     background: red;
+
+But, first of all, background of what? You need to select the element you want to change the style. This time, it is `<div>` -- so, you will say, select "div" and open its properties, and find "background" and change whatever it has by default with the value "red". 
+
+     div {
+          background: red;
+     }
+
+and you will put this code in `<style>` like this:
+
+     <html>
+          <head> </head>
+          <style> 
+               div {
+                    background: red;
+               }
+          </style>
+          <body>
+               <div> </div>
+          <script> </script>
+          </body>
+     </html>
+
 
 
 
