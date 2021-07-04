@@ -18,6 +18,8 @@ In this course, we will write "internal" css codes and organize/maintenance css 
 
 ---
 
+#### basic internal css syntax
+
 CSS is mostly add-on styling to "the" html element. You need to pick the html part/element to apply the style. (cf. you can add some contents to html via css code -- advanced one).
 
 - First, you need to have the html, something marked up with html tag in `<body>`
@@ -93,28 +95,28 @@ But, it is not yet visible, because it doesn't have size (too small as almost no
 
 Disappointingly, it is not shown yet because there is no height (so it is too thin to be visible). 
 
- <html>
-      <head> </head>
-      <style> 
-           div {
-                background: red;
-                width: 100px;
-                height: 100px;    
-           }
-      </style>
-      <body>
-           <div> </div>
-      <script> </script>
-      </body>
- </html>
+      <html>
+           <head> </head>
+           <style> 
+                div {
+                     background: red;
+                     width: 100px;
+                     height: 100px;    
+                }
+           </style>
+           <body>
+                <div> </div>
+           <script> </script>
+           </body>
+      </html>
 
 Now you will see the red box when you preview the code (cmd+i).
-
-
 
 ---
 
 ### activity: changing html element styles: color, font, layout(basic)
+
+
 
 ---
 
