@@ -207,17 +207,61 @@ and when you call those group of elements in `<style>` with . (the period) like 
                } 
 
 
+---
+
+#### basics of layout (unit)
+
+location: top, left, right, bottom + z-index
+
+relative units (w) and responsive layout
+
+space: margin and padding
+
+---
+
+#### basics of colors
+
+understanding color codes: by name, by hex, by rgb (red-green-blue lights), or by hsl (hue-saturation-lightness)
+
+alpha (transparency - opacity
 
 
 ---
 
+#### basics of font + icon
+
+font colors
+
+hypertext style: decoration (underline), vlink
+
+font family
+
+(extra) icon fonts
+
+---
+
+
 ### activity: changing html element styles: color, font, layout(basic)
+
+Now, you are ready to change the style of the contents. 
+
+I want you try to change the visual styles of your assignment02. Starting with the rough layout (but you may need to set up the background color with non-transparent one - so you can see the changes). Here are some of what you may want to try.
+
+*Layout (overall)*
+- Have a different background colors in header and footer from the main
+- Have a different (subtle) changes in background colors in sections/ articles
+- Have more or less top/bottom margins between the header - main - footer 
+- Have more or less paddings for header, footer, and/or main contents
 
 
 
 ---
 
 ### assignment03: color contrast check
+
+You may realize that many of visual styles are not actually contributing to a better web-accessibility. But one of a few things that influence a perceivable interface and accessibility is about color "contrast". Here the importance is on the "contrast" not the color. that means, it doesn't matter if you use red or blue but how to use two colors enough contrasted from each other mostly in brightness (ex. big (lightness) contrast means one is close to white and the other is close to black). Therefore, whatever color you pick as stand-out (foreground color or focus), you will choose the background color that will make that foreground color more visible and distinguished. The basic tactic is to make the background less attentive, less saturated (= having less pigment). 
+
+
 
 ---
 
