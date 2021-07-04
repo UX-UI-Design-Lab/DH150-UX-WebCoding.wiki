@@ -226,7 +226,26 @@ select the multiples using `,` -- https://developer.mozilla.org/en-US/docs/Web/C
 
 *location: top, left, right, bottom + z-index, and position*
 
-I would like to put the div around in the different location of the browser. Let's have only the pink box. There 
+I would like to put the div around in the different location of the browser. Let's have only the pink box. Now you can expect that there must be css properties that you can change the value for the new position. Let's try x=200px and y=200px. In css, the horizontal axis is either left right, vertical lis top or bottom. The reference point is, by default, the top and left corner. Imagine you pick up the box and put the top-left point on the coordinate (200, 200).
+
+     <style>
+          #pinkBox {
+               left: 200px;
+               top: 200px;
+               
+               width: 100px;
+               height: 100px;
+
+               background-color: pink;
+          }
+     </style>
+
+Does it work? If not, why?
+
+When you locate something on the browser, it is like a map. When you say a point coordinate (x, y), you need to clearly explain where you think it as the origin (0, 0). We haven't say that information so the browser didn't do anything yet.
+
+CSS property `position` is for that purpose. https://developer.mozilla.org/en-US/docs/Web/CSS/position
+By default, `position: static; ` which means, it will show the element by the order in the document and simply ignore any reposition efforts (like setting left: 200px > ignored). But if you set `position: absolute;` the browser understand the origin (0, 0) as top-left corder of its container (= or closest positioned ancestor, or a parent), which means in this simple demo case, `<body>` contains `<div id="pinkBox">` so, absolute position of pinkBox will refer to its parent body's (0, 0). 
 
 
 
