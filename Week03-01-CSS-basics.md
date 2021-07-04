@@ -184,6 +184,9 @@ Then, how can I write that I want to select the element with the unique name/id 
 
 you will use # to select the element that has the id as marked after #. (#pinkBox, = select the html element with the id "pinkBox").
 
+
+Reference to ID selector -- https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors
+
 ---
 
 Next, what if I want to pick up multiple items and control its style at the same time? For example, I want to make all the odd numbered boxes in red; the even numbered boxes in pink. Then, you will use class.
@@ -207,15 +210,29 @@ and when you call those group of elements in `<style>` with . (the period) like 
                } 
 
 
+Reference to class selector -- https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors
+
+For more information on how you write the proper css selector, check here: 
+
+select all `*` -- https://developer.mozilla.org/en-US/docs/Web/CSS/Universal_selectors
+
+select the multiples using `,` -- https://developer.mozilla.org/en-US/docs/Web/CSS/Selector_list
+
+(advanced) select when the attribute value matches -- https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors
+
 ---
 
 #### basics of layout (unit)
 
-location: top, left, right, bottom + z-index
+*location: top, left, right, bottom + z-index, and position*
 
-relative units (viewport width, height like vw, vh vs. %) and responsive layout
+I would like to put the div around in the different location of the browser. Let's have only the pink box. There 
 
-space: margin and padding
+
+
+*relative units (viewport width, height like vw, vh vs. %) and responsive layout*
+
+*space: margin and padding, understand the box model*
 
 ---
 
@@ -237,6 +254,11 @@ hypertext style: decoration (underline), vlink
 font family
 
 (extra) icon fonts
+
+
+---
+If you are curious what other css properties you can control, check : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference
+
 
 ---
 
@@ -278,7 +300,7 @@ Based on the design you made in activity, I want you to generate several color v
 
 - Make an achromatic (grayscale) or monochromatic version for the extreme color blind situation. 
 
-- Make a light mode without a pure white (#FFFFFF) background. 
+- Make a light mode without using a pure white (#FFFFFF) as background. 
 
 I want you to test the color-contrast of the original trial (= activity version) and report if it passed WCAG2.1 AA level (4.5:1 for text, 3:1 for large text and icons). You don't need to revise the original design.
 
