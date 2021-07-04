@@ -112,6 +112,103 @@ Disappointingly, it is not shown yet because there is no height (so it is too th
 
 Now you will see the red box when you preview the code (cmd+i).
 
+#### css selector (tag, #, class)
+
+I want more red boxes! I guess I can make as many as I want by copy and paste the divs. 
+
+
+      <html>
+           <head> </head>
+           <style> 
+                div {
+                     background: red;
+                     width: 100px;
+                     height: 100px;    
+                }
+           </style>
+           <body>
+                <div> </div>
+                <div> </div>
+                <div> </div>
+                <div> </div>
+                <div> </div>
+           <script> </script>
+           </body>
+      </html>
+
+It will show many boxes - stacked up. All divs are in red! It means, when I asked to select div, all the divs are selected. (awesome!)
+
+---
+
+What if I want the last box in black? There can be several solutions - if you remember the specific in-line style code example I provided when I explained cascading, you can do this way:
+
+      <html>
+           <head> </head>
+           <style> 
+                div {
+                     background: red;
+                     width: 100px;
+                     height: 100px;    
+                }
+           </style>
+           <body>
+                <div> </div>
+                <div> </div>
+                <div> </div>
+                <div> </div>
+                <div style="background:black"> </div>
+           <script> </script>
+           </body>
+      </html>
+
+It works! But the better way to control the style of the specific element is using ID (#).
+You can use that id for body as you made for `<a href="#">`. So, let's try, I want make the third div as pink. I will add the third div with id="pinkBox" like `<div id="pinkBox>` and have the special style code for it in the `<style>`. The question is how I can call that "pinkBox"? 
+
+If you call the "pinkBox" in `<style>` as pinkBox like this:
+
+          <style>
+               pinkBox {
+                    background: pink;
+               } 
+          </style>
+
+It doesn't work. ... guess why? Because CSS understand pinkBox as a tag - so it will find `<pinkBox>` and `</pinkBox>` in html.
+
+Then, how can I write that I want to select the element with the unique name/id "pinkBox"? 
+
+          <style>
+               #pinkBox {
+                    background: pink;
+               } 
+          </style>
+
+you will use # to select the element that has the id as marked after #. (#pinkBox, = select the html element with the id "pinkBox").
+
+---
+
+Next, what if I want to pick up multiple items and control its style at the same time? For example, I want to make all the odd numbered boxes in red; the even numbered boxes in pink. Then, you will use class.
+
+In html element, you can assign class attribute with a certain name. Like for all the odd numbered divs, set the class as "odd"; for all the even numbered divs, set the class as "even".
+
+                <div class="odd"> </div>
+                <div class="even"> </div>
+                <div class="odd"> </div>
+                <div class="even"> </div>
+                <div class="odd"> </div>
+
+and when you call those group of elements in `<style>` with . (the period) like this:
+
+          <style>
+               .odd {
+                    background: red;
+               } 
+               .even {
+                    background: pink;
+               } 
+
+
+
+
 ---
 
 ### activity: changing html element styles: color, font, layout(basic)
