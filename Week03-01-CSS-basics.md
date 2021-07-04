@@ -213,7 +213,7 @@ and when you call those group of elements in `<style>` with . (the period) like 
 
 location: top, left, right, bottom + z-index
 
-relative units (w) and responsive layout
+relative units (viewport width, height like vw, vh vs. %) and responsive layout
 
 space: margin and padding
 
@@ -221,9 +221,9 @@ space: margin and padding
 
 #### basics of colors
 
-understanding color codes: by name, by hex, by rgb (red-green-blue lights), or by hsl (hue-saturation-lightness)
+understanding color codes: by name, by hex, by rgb() (red-green-blue lights), or by hsl() (hue-saturation-lightness)
 
-alpha (transparency - opacity
+alpha (transparency - opacity)
 
 
 ---
@@ -241,7 +241,7 @@ font family
 ---
 
 
-### activity: changing html element styles: color, font, layout(basic)
+### activity: changing html element styles: color, font/typography, layout(basic)
 
 Now, you are ready to change the style of the contents. 
 
@@ -253,7 +253,18 @@ I want you try to change the visual styles of your assignment02. Starting with t
 - Have more or less top/bottom margins between the header - main - footer 
 - Have more or less paddings for header, footer, and/or main contents
 
+*Typography*
+- Have a different font-family style for heading (h1, h2, ...) vs. plain text (p)
+- Change the font-size bigger or smaller (or responsive by using a relative unit)
+- Change the hypertext with different style, different color/background-color, without decoration (underline)
+- Change the text alignment (left, right, justified)
 
+*Colors*
+- Have different font colors in hue, saturation, lightness
+- Change the opacity of the color (transparent) and see how the overlapped elements in mixed colors
+- (advanced) Apply a gradual changes in colors (=gradient), which may be great only if you use it properly.
+
+Try and share the work (url) of what you made on CCLE forum. 
 
 ---
 
@@ -261,7 +272,17 @@ I want you try to change the visual styles of your assignment02. Starting with t
 
 You may realize that many of visual styles are not actually contributing to a better web-accessibility. But one of a few things that influence a perceivable interface and accessibility is about color "contrast". Here the importance is on the "contrast" not the color. that means, it doesn't matter if you use red or blue but how to use two colors enough contrasted from each other mostly in brightness (ex. big (lightness) contrast means one is close to white and the other is close to black). Therefore, whatever color you pick as stand-out (foreground color or focus), you will choose the background color that will make that foreground color more visible and distinguished. The basic tactic is to make the background less attentive, less saturated (= having less pigment). 
 
+Based on the design you made in activity, I want you to generate several color variations.
 
+- Make a website in dark mode. Which means, your background should be darker (lower in lightness) than your foreground objects like texts. (don't worry too much if you have the images that might have bright background in it and creates funny looking - we will handle it later).
+
+- Make an achromatic (grayscale) or monochromatic version for the extreme color blind situation. 
+
+- Make a light mode without a pure white (#FFFFFF) background. 
+
+I want you to test the color-contrast of the original trial (= activity version) and report if it passed WCAG2.1 AA level (4.5:1 for text, 3:1 for large text and icons). You don't need to revise the original design.
+
+Then, as you develop the variations, I want you to check and revise your color-design-variations. You need to report the final version of the dark mode, mono/a-chromatic, and light mode with the evidence that they compliant with the WCAG2.1 color contrast requirement.
 
 ---
 
