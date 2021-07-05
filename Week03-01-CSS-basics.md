@@ -316,7 +316,7 @@ Test the code and resize the window size, you can see the box is located itself 
 
 The basics of responsive system is using the relative units. (And there will be some more next week as an advanced topic.)
 
-*space: margin and padding, understand the box model*
+##### space: margin and padding, understand the box model*
 
 In css, basically you will put the content in a box - so you can apply styles. 
 
@@ -380,9 +380,28 @@ For demonstration, I will go back with the multiple divs without absolute positi
 
 if you test the code, you can see each box is separated by some space - that is the margin. The exact size of the space between the two divs is in this case, 20px = 10px(from the margin-bottom of the first box) + 10px(from the margin-top of the second-box). This margin will help you to divide the space between the contents by adding some space.
 
-Next, the other type of space is inside of the box (inward from the border to the content). It is like a bubble wrap area when you got the package from Amazon. Let's test with a text - I will put Hs and Ts to see how the font hits the top and left. If you see the left, T or H meets the exact the starting point of the box. It means, there is no padding assigned (by default).
+Next, the other type of space is inside of the box (inward from the border to the content). It is like a bubble wrap area when you got the package from Amazon. Let's test with a text - I will put Hs and Ts to see how the font hits the top and left. If you see the left, T or H meets the exact the starting point of the box. It means, there is no padding assigned (by default). 
 
+When you apply padding, you can see the text is spaced from the border. 
  
+     ....
+     <style>
+
+          div {
+               ...
+               padding: 10px;
+          }
+          
+     </style>
+     <body>
+
+        <div> THTHTHTH </div>
+        <div> </div>
+        ....
+
+Understanding padding is very helpful to make the text block look comfortable. 
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/padding
 
 ---
 
