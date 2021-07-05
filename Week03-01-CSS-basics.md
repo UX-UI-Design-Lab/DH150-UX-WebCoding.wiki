@@ -247,9 +247,46 @@ When you locate something on the browser, it is like a map. When you say a point
 CSS property `position` is for that purpose. https://developer.mozilla.org/en-US/docs/Web/CSS/position
 By default, `position: static; ` which means, it will show the element by the order in the document and simply ignore any reposition efforts (like setting left: 200px > ignored). But if you set `position: absolute;` the browser understand the origin (0, 0) as top-left corder of its container (= or closest positioned ancestor, or a parent), which means in this simple demo case, `<body>` contains `<div id="pinkBox">` so, absolute position of pinkBox will refer to its parent body's (0, 0). 
 
+     <style>
+          #pinkBox {
+               position: absolute;
 
+               left: 200px;
+               top: 200px;
+               
+               width: 100px;
+               height: 100px;
+
+               background-color: pink;
+          }
+     </style>
+
+Test the code and check the changes in the location of the pink box.
 
 *relative units (viewport width, height like vw, vh vs. %) and responsive layout*
+
+When we talk about coordination (of the map), the most important thing to check is the unit - if we don't know that 1 means 1 meter or 1 feet, it gets really confusing to find the right position (and size). On screen, especially LCD screen, we have lots of tiny lamps - and in the old days, each lamp was considered as one unit (= pixel). Nowadays, the unit pixel (px) may not be exactly matching the physical LCDs but conceptually you may understand it is more of physical lamps. (-> so, sometimes they are not square, and that specific ratio is how the screen's physical dimension is). Therefore let's simply say px is a unit that is absolute, not changing by context (=whichever size the browser would be).
+
+On the contrary, you can think of the size in a relative unit. Like, 50% of the width. So, you can use % when you want to say the proportion. But you need to be careful that percentage always refers to the parent's size. 
+
+If you want make something "responsive" - which means you want to dynamically change by referring to the current window size, for example, putting the box exactly centered in the window, you will use viewport unit. it starts with v - then add w for width or h for height. 
+
+     <style>
+          #pinkBox {
+               position: absolute;
+
+               left: 50vw;
+               top: 50vh;
+               
+               width: 100px;
+               height: 100px;
+
+               background-color: pink;
+          }
+     </style>
+
+https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units#numbers_lengths_and_percentages
+
 
 *space: margin and padding, understand the box model*
 
