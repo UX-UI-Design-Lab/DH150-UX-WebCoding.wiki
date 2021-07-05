@@ -285,10 +285,104 @@ If you want make something "responsive" - which means you want to dynamically ch
           }
      </style>
 
+When you check, first you may notice that the box is not exactly centered (because the let-top corner of the box is centered) - if you feel it really uncomfortable, try this code with a detailed adjustment.
+
+
+     <style>
+          #pinkBox {
+               position: absolute;
+
+               left: calc(50vw - 50px);
+               top: calc(50vh - 50px;
+               
+               width: 100px;
+               height: 100px;
+
+               background-color: pink;
+          }
+     </style>
+
+I pushed the box with the half of its width toward left-side, by calc(50vw - 50px) and same to the height. What you can see here is, the top-corner of the browser (body) is (0,0) -- and when you decrease the coordinate on x, the object moves to the left. The interesting thing is about y-axis, when you decrease, the object moves up. (increasing, going down) - which may not be familiar to you, especially if you had imagined the normal cartesian coordinate system on the browser.  
+
+here are some more information about calc() css function:
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/calc()
+
+more of css function (some we will play with next week, like rotation and filter):
+
 https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units#numbers_lengths_and_percentages
 
+Test the code and resize the window size, you can see the box is located itself centered by adjusting the window size = or responsive. 
+
+The basics of responsive system is using the relative units. (And there will be some more next week as an advanced topic.)
 
 *space: margin and padding, understand the box model*
+
+In css, basically you will put the content in a box - so you can apply styles. 
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model
+
+That box, whichever html element you use, has some specifications about the inner (padding) or outer (margin) spacing. Be default, the border is transparent and 0. So, the outcome from your background-color is purely the content area. But when you make the border visible (which code will be covered later week when we work on buttons in detail), you can see that the referencing point of the box is actually the top-left position of the outside border. 
+
+     <style>
+          #pinkBox {
+               position: absolute;
+
+               left: calc(50vw - 50px);
+               top: calc(50vh - 50px;
+               
+               width: 100px;
+               height: 100px;
+
+               background-color: pink;
+               border: 10px solid red;
+          }
+     </style>
+
+so, to make it centered, again, we need to subtract a bit (border thickness).
+
+     <style>
+          #pinkBox {
+               position: absolute;
+
+               left: calc(50vw - 50px - 10px);
+               top: calc(50vh - 50px - 10px;
+               
+               width: 100px;
+               height: 100px;
+
+               background-color: pink;
+               border: 10px solid red;
+          }
+     </style>
+
+But, around this border, there are invisible space. Margin is the space around the box (outside of the border). It influences when you place the neighboring box. 
+
+For demonstration, I will go back with the multiple divs without absolute positioning - let's test with margin = 10px and make two divs.
+
+     ....
+     <style>
+
+          div {
+               background: red;
+               width: 100px;
+               height: 100px;
+               border: 1px solid pink;
+               margin: 10px;
+          }
+          
+     </style>
+     <body>
+
+        <div> </div>
+        <div> </div>
+        ....
+
+if you test the code, you can see each box is separated by some space - that is the margin. The exact size of the space between the two divs is in this case, 20px = 10px(from the margin-bottom of the first box) + 10px(from the margin-top of the second-box). This margin will help you to divide the space between the contents by adding some space.
+
+Next, the other type of space is inside of the box (inward from the border to the content). It is like a bubble wrap area when you got the package from Amazon. Let's test with a text - I will put Hs and Ts to see how the font hits the top and left. If you see the left, T or H meets the exact the starting point of the box. It means, there is no padding assigned (by default).
+
+ 
 
 ---
 
