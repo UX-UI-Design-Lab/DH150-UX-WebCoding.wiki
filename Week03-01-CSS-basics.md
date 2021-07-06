@@ -509,22 +509,23 @@ If you want to have a different font family, find what you link here: https://fo
 - copy the code in the first gray box (link) and paste it inside `<head>`
 - copy the code in the second gray box (font-family: ...) and paste it inside of your css selector code { ... }
 
-     <head> 
-       <link rel="preconnect" href="https://fonts.googleapis.com">
-       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-       <link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@600;700&display=swap" rel="stylesheet">
-     </head>
+       <head> 
+           <link rel="preconnect" href="https://fonts.googleapis.com">
+           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+           <link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@600;700&display=swap" rel="stylesheet">
+        </head>
 
-     <style>
-          a {
+        <style>
+           a {
             font-family: 'Yanone Kaffeesatz', sans-serif;
             text-decoration: none;
             color: hsla(330, 75%, 75%, 0.9);
-          }
+           }
 
-     </style>
-     <body>
-          <a href="https://getty.edu" target="_blank"> Getty </a>
+         </style>
+
+         <body>
+             <a href="https://getty.edu" target="_blank"> Getty </a>
 
      .....
 
