@@ -10,9 +10,9 @@ Objectives:
 
 It is so exciting to start our styling with css. CSS refers to "Cascading Style Sheet" -- which means, it is about styling (ex. fashion style, mostly visuals) and it is a kind of (data) sheet (ex. imaging what you see in the excel sheet, google sheet - tabulated data structure). 
 
-The remaining term "cascading" is related to the internal rule how to prioritize which style-code will be applied at the end (because, as you know, in terms of fashion, many will want to comment/suggest/force a certain things and vary frequently you need to deal with which one you need to listen and follow). "Cascading" will take the rule that the last come will be served - whatever style code updates found latest/closest to the element will be applied. For example, you can add css code in several ways, 1) by external css file (and `<link>` to the current file in `<head>`>; 2) by internal css code in `<style>`; 3) by in-line css code directly hard-wired into the html tag like `<h1 style="color:red">`. In this case, in-line css code will applied; if there is no inline style, then internal css code in `<style>`; then the external css code. But, the easiest way to understand cascading is, suppose that you paint the wall -- first the constructor painted in white by default (external css); and the previous owner of the house painted in red (internal); but as a current resident, you want the blue wall so painted it blue (in-line). So, blue wins and the last style of the wall is presented as blue. I will show you the example during the class demo.
+The remaining term "cascading" is related to the internal rule how to prioritize which style-code will be applied at the end (because, as you know, in terms of fashion, many will want to comment/suggest/force a certain things and vary frequently you need to deal with which one you need to listen and follow). "Cascading" will take the rule that the last come will be served - whatever style code updates found latest/closest to the element will be applied. For example, you can add css code in several ways, 1) by external css file (and `<link>` to the current file in `<head>`>; 2) by internal css code in `<style>`; 3) by in-line css code directly hard-wired into the html tag like `<h1 style="color:red">`. In this case, in-line css code will be applied; if there is no inline style, then internal css code in `<style>`; then the external css code. But, the easiest way to understand cascading is, suppose that you paint the wall -- first the constructor painted in white by default (external css); and the previous owner of the house painted in red (internal); but as a current resident, you want the blue wall so painted it blue (in-line). So, blue wins and the last style of the wall is presented as blue. I will show you the example during the class demo.
 
-Though in-line style code is powerful and directly impacts on the element, it has some limitations. It is using style attribute of html, so the style code is only for that element. If you want to reuse that style, the best way is to copy and paste over again. If you feel that "okay, copy-paste is easy!", but if the changes over again and you need to copy-paste every time such minor changes happen through thousand lines, it is not "easy". Especially when you cannot remember all the elements you applied a certain style and forgot to apply the changes to some elements, that process feels so inefficient at the end. In sum, for the reusability and maintenance of style, people developed how to separate styling from the html (structure). -- later it was helpful to separate the interactivity from the code. (but in old version, you can find that all-things-are-mixed-up kind of code: ex. `<h1 style="color:red" onclick= "getElementById('demo').innerHTML = Date()>` 
+Though in-line style code is powerful and directly impacts on the element, it has some limitations. It is using the style attribute of html, so the style code is only for that element. If you want to reuse that style, the best way is to copy and paste over again. If you feel that "okay, copy-paste is easy!", but if the changes over again and you need to copy-paste every time such minor changes happen through a thousand lines, it is not "easy". Especially when you cannot remember all the elements you applied a certain style and forgot to apply the changes to some elements, that process feels so inefficient at the end. In sum, for the reusability and maintenance of style, people developed how to separate styling from the html (structure). -- later it was helpful to separate the interactivity from the code. (but in the old version, you can find that all-things-are-mixed-up kind of code: ex. `<h1 style="color:red" onclick= "getElementById('demo').innerHTML = Date()>` 
 
 In this course, we will write "internal" css codes and organize/maintenance css codes inside `<style>` of the current working .html
 
@@ -24,7 +24,7 @@ CSS is mostly add-on styling to "the" html element. You need to pick the html pa
 
 - First, you need to have the html, something marked up with html tag in `<body>`
 - You will select the tag you want to change its style.
-- in `<style>`, you will set up the instruction about what you want to re-style, and how to.
+- in `<style>`, you will set up the instructions about what you want to re-style, and how to.
 
 I would like to start with the empty box with `<div>` because it is clearer to demonstrate the visual styles with.
 
@@ -52,11 +52,11 @@ Let's have a box. I will use `<div>`
 
 Well, when you test the preview, you won't see anything -- guess the reason why?
 
-Because the empty `<div>` is actually not a box (which is assumed to have some shape/structure) but a transparent plastic bag (or more like a shrink kitchen wrap). Without contents, it doesn't have any presence. To show it, we need to make it as a structure - by assigning a size (width = 100px and height = 100px). And it is still invisible, because it is transparent. So, let's paint it, maybe in red. Now, you need to write something like, "I would like to change the background color of div as red". This time, background is a css property you can change and red is the value you want to assign to that background property. The internal css syntax will be like this.
+Because the empty `<div>` is actually not a box (which is assumed to have some shape/structure) but a transparent plastic bag (or more like a shrink kitchen wrap). Without content, it doesn't have any presence. To show it, we need to make it as a structure - by assigning a size (width = 100px and height = 100px). And it is still invisible, because it is transparent. So, let's paint it, maybe in red. Now, you need to write something like, "I would like to change the background color of div as red". This time, background is a css property you can change and red is the value you want to assign to that background property. The internal css syntax will be like this.
 
      background: red;
 
-But, first of all, background of what? You need to select the element you want to change the style. This time, it is `<div>` -- so, you will say, select "div" and open its properties, and find "background" and change whatever it has by default with the value "red". 
+But, first of all, the background of what? You need to select the element you want to change the style. This time, it is `<div>` -- so, you will say, select "div" and open its properties, and find "background" and change whatever it has by default with the value "red". 
 
      div {
           background: red;
@@ -162,7 +162,7 @@ What if I want the last box in black? There can be several solutions - if you re
       </html>
 
 It works! But the better way to control the style of the specific element is using ID (#).
-You can use that id for body as you made for `<a href="#">`. So, let's try, I want make the third div as pink. I will add the third div with id="pinkBox" like `<div id="pinkBox>` and have the special style code for it in the `<style>`. The question is how I can call that "pinkBox"? 
+You can use that id for body as you made for `<a href="#">`. So, let's try, I want to make the third div as pink. I will add the third div with id="pinkBox" like `<div id="pinkBox>` and have the special style code for it in the `<style>`. The question is how I can call that "pinkBox"? 
 
 If you call the "pinkBox" in `<style>` as pinkBox like this:
 
@@ -172,7 +172,7 @@ If you call the "pinkBox" in `<style>` as pinkBox like this:
                } 
           </style>
 
-It doesn't work. ... guess why? Because CSS understand pinkBox as a tag - so it will find `<pinkBox>` and `</pinkBox>` in html.
+It doesn't work. ... guess why? Because CSS understands "pinkBox" as a tag - so it will find `<pinkBox>` and `</pinkBox>` in html.
 
 Then, how can I write that I want to select the element with the unique name/id "pinkBox"? 
 
@@ -191,7 +191,7 @@ Reference to ID selector -- https://developer.mozilla.org/en-US/docs/Web/CSS/ID_
 
 Next, what if I want to pick up multiple items and control its style at the same time? For example, I want to make all the odd numbered boxes in red; the even numbered boxes in pink. Then, you will use class.
 
-In html element, you can assign class attribute with a certain name. Like for all the odd numbered divs, set the class as "odd"; for all the even numbered divs, set the class as "even".
+In html element, you can assign "class" attribute with a certain name. Like for all the odd numbered divs, set the class as "odd"; for all the even numbered divs, set the class as "even".
 
                 <div class="odd"> </div>
                 <div class="even"> </div>
@@ -199,7 +199,7 @@ In html element, you can assign class attribute with a certain name. Like for al
                 <div class="even"> </div>
                 <div class="odd"> </div>
 
-and when you call those group of elements in `<style>` with . (the period) like this:
+and when you call those groups of elements in `<style>` with . (the period) like this:
 
           <style>
                .odd {
@@ -226,7 +226,7 @@ select the multiples using `,` -- https://developer.mozilla.org/en-US/docs/Web/C
 
 ##### location: top, left, right, bottom and position
 
-I would like to put the div around in the different location of the browser. Let's have only the pink box. Now you can expect that there must be css properties that you can change the value for the new position. Let's try x=200px and y=200px. In css, the horizontal axis is either left right, vertical lis top or bottom. The reference point is, by default, the top and left corner. Imagine you pick up the box and put the top-left point on the coordinate (200, 200).
+I would like to put the div around in the different locations of the browser. Let's have only the pink box. Now you can expect that there must be css properties that you can change the value for the new position. Let's try x=200px and y=200px. In css, the horizontal axis is either left right, the vertical is top or bottom. The reference point is, by default, the top and left corner. Imagine you pick up the box and put the top-left point on the coordinate (200, 200).
 
      <style>
           #pinkBox {
@@ -242,10 +242,10 @@ I would like to put the div around in the different location of the browser. Let
 
 Does it work? If not, why?
 
-When you locate something on the browser, it is like a map. When you say a point coordinate (x, y), you need to clearly explain where you think it as the origin (0, 0). We haven't say that information so the browser didn't do anything yet.
+When you locate something on the browser, it is like a map. When you say a point coordinate (x, y), you need to clearly explain where you think it is as the origin (0, 0). We haven't say that information so the browser didn't do anything yet.
 
 CSS property `position` is for that purpose. https://developer.mozilla.org/en-US/docs/Web/CSS/position
-By default, `position: static; ` which means, it will show the element by the order in the document and simply ignore any reposition efforts (like setting left: 200px > ignored). But if you set `position: absolute;` the browser understand the origin (0, 0) as top-left corder of its container (= or closest positioned ancestor, or a parent), which means in this simple demo case, `<body>` contains `<div id="pinkBox">` so, absolute position of pinkBox will refer to its parent body's (0, 0). 
+By default, `position: static; ` which means, it will show the element by the order in the document and simply ignore any reposition efforts (like setting left: 200px > ignored). But if you set `position: absolute;` the browser understand the origin (0, 0) as top-left corner of its container (= or closest positioned ancestor, or a parent), which means in this simple demo case, `<body>` contains `<div id="pinkBox">` so, absolute position of pinkBox will refer to its parent body's (0, 0). 
 
      <style>
           #pinkBox {
@@ -265,11 +265,11 @@ Test the code and check the changes in the location of the pink box.
 
 ##### relative units (% and viewport width, height like vw, vh) and responsive layout
 
-When we talk about coordination (of the map), the most important thing to check is the unit - if we don't know that 1 means 1 meter or 1 feet, it gets really confusing to find the right position (and size). On screen, especially LCD screen, we have lots of tiny lamps - and in the old days, each lamp was considered as one unit (= pixel). Nowadays, the unit pixel (px) may not be exactly matching the physical LCDs but conceptually you may understand it is more of physical lamps. (-> so, sometimes they are not square, and that specific ratio is how the screen's physical dimension is). Therefore let's simply say px is a unit that is absolute, not changing by context (=whichever size the browser would be).
+When we talk about coordination (of the map), the most important thing to check is the unit - if we don't know that 1 means 1 meter or 1 feet, it gets really confusing to find the right position (and size). On screen, especially LCD screens, we have lots of tiny lamps - and in the old days, each lamp was considered as one unit (= pixel). Nowadays, the unit pixel (px) may not be exactly matching the physical LCDs but conceptually you may understand it is more like physical lamps. (-> so, sometimes they are not square, and that specific ratio is how the screen's physical dimension is). Therefore let's simply say px is a unit that is absolute, not changing by context (=whichever size the browser would be).
 
-On the contrary, you can think of the size in a relative unit. Like, 50% of the width. So, you can use % when you want to say the proportion. But you need to be careful that percentage always refers to the parent's size. 
+On the contrary, you can think of the size in a relative unit. Like, 50% of the width. So, you can use % when you want to say the proportion. But you need to be careful that the percentage always refers to the parent's size. 
 
-If you want make something "responsive" - which means you want to dynamically change by referring to the current window size, for example, putting the box exactly centered in the window, you will use viewport unit. it starts with v - then add w for width or h for height. 
+If you want to make something "responsive" - which means you want to dynamically change by referring to the current window size, for example, putting the box exactly centered in the window, you will use a viewport unit. it starts with v - then add w for width or h for height. 
 
      <style>
           #pinkBox {
@@ -285,7 +285,7 @@ If you want make something "responsive" - which means you want to dynamically ch
           }
      </style>
 
-When you check, first you may notice that the box is not exactly centered (because the let-top corner of the box is centered) - if you feel it really uncomfortable, try this code with a detailed adjustment.
+When you check, first you may notice that the box is not exactly centered (because the left-top corner of the box is centered) - if you feel it really uncomfortable, try this code with a detailed adjustment.
 
 
      <style>
@@ -302,7 +302,7 @@ When you check, first you may notice that the box is not exactly centered (becau
           }
      </style>
 
-I pushed the box with the half of its width toward left-side, by calc(50vw - 50px) and same to the height. What you can see here is, the top-corner of the browser (body) is (0,0) -- and when you decrease the coordinate on x, the object moves to the left. The interesting thing is about y-axis, when you decrease, the object moves up. (increasing, going down) - which may not be familiar to you, especially if you had imagined the normal cartesian coordinate system on the browser.  
+I pushed the box with half of its width toward the left-side, by `calc(50vw - 50px)` and the same to the height. What you can see here is, the top-corner of the browser (body) is (0,0) -- and when you decrease the coordinate on x, the object moves to the left. The interesting thing is about the y-axis, when you decrease, the object moves up. (increasing, going down) - which may not be familiar to you, especially if you had imagined the normal cartesian coordinate system on the browser.  
 
 here are some more information about calc() css function:
 
@@ -314,7 +314,7 @@ https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_un
 
 Test the code and resize the window size, you can see the box is located itself centered by adjusting the window size = or responsive. 
 
-The basics of responsive system is using the relative units. (And there will be some more next week as an advanced topic.)
+The basics of a responsive system is using the relative units. (And there will be some more next week as an advanced topic.)
 
 ##### space: margin and padding, understand the box model*
 
@@ -322,7 +322,7 @@ In css, basically you will put the content in a box - so you can apply styles.
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model
 
-That box, whichever html element you use, has some specifications about the inner (padding) or outer (margin) spacing. Be default, the border is transparent and 0. So, the outcome from your background-color is purely the content area. But when you make the border visible (which code will be covered later week when we work on buttons in detail), you can see that the referencing point of the box is actually the top-left position of the outside border. 
+That box, whichever html element you use, has some specifications about the inner (padding) or outer (margin) spacing. By default, the border is transparent and 0. So, the outcome from your background-color is purely the content area. But when you make the border visible (of which code will be covered in the later weeks when we work on buttons in detail), you can see that the referencing point of the box is actually the top-left position of the outside border. 
 
      <style>
           #pinkBox {
@@ -356,7 +356,7 @@ so, to make it centered, again, we need to subtract a bit (border thickness).
           }
      </style>
 
-But, around this border, there are invisible space. Margin is the space around the box (outside of the border). It influences when you place the neighboring box. 
+But, around this border, there are invisible spaces. Margin is the space around the box (outside of the border). It influences when you place the neighboring box. 
 
 For demonstration, I will go back with the multiple divs without absolute positioning - let's test with margin = 10px and make two divs.
 
@@ -415,11 +415,11 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/background-color
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#color_keywords
 
-We can also use the old color code like hexadecimals (#FFFFFF) or by rgb() (red-green-blue light combination). I should say, however, it is not best intuitive for human (who knows #ef0658 is for which color???). First, we are not familar with additive color system (mixing lights, so if you turn all three Red, Green, Blue lamps on, it turns white. 
+We can also use the old color code like hexadecimals (#FFFFFF) or by rgb() (red-green-blue light combination). I should say, however, it is not best intuitive for human (who knows #ef0658 is for which color???). First, we are not familiar with the additive color system (mixing lights, so if you turn all three Red, Green, Blue lamps on, it turns white. 
 
 To make this explanation long, which you may skip, all on means 11111111 (8 bits); it will make the number 15 which is F in hexadecimal, but you will use two bits (8 + 8 bits = 16) for 32bits color system, therefore FF, for turn on the Red. Next FF means turn on all Green, then the last two FF means turn on all Blue. It is hexadecimal (so with the special character # to say it is not the normal number but you may have a, b, c, d, f for 10, 11, 12, 13, 14, 15) and #FFFFFF is, therefore, WHITE. In the same way, of you turn off all, 00, #000000 means BLACK. 
 
-And when you write this FF in our decimal number, it is 255. So, a bit kindly you can use color with rgb function, rgb(255, 255, 255) means WHITE, rgb(0, 0, 0) means BLACK. 
+And when you write this FF in our decimal number, it is 255. So, a bit kindly you can use color with the rgb() function, rgb(255, 255, 255) means WHITE, rgb(0, 0, 0) means BLACK. 
 
 So, #FF0000 is turning on only Red lights, which can be said as rgb(255, 0, 0). So to be RED.
 #00FF00 is turning on only Green lights, which can be said as rgb(0, 255, 0). So to be GREEN.
@@ -445,7 +445,7 @@ To use hsl(), you just need to remember the color wheel,
 
 ##### alpha (transparency - opacity)
 
-The other factor that influence the perception of color is transparency - how much you want to mix up with the colors from the underneath. you can make the element transparent using css opacity property (0 is for transparent, 1 is for opaque):
+The other factor that influences the perception of color is transparency - how much you want to mix up with the colors from the underneath. you can make the element transparent using css opacity property (0 is for transparent, 1 is for opaque):
   
      opacity: 0;
 
@@ -453,7 +453,7 @@ Also, you can use "transparent" as a color name
 
      background-color: transparent;
 
-which, by the way, not very efficient because by default, the element background is transparent. (the white or gray background comes from browser window).
+which, by the way, is not very efficient because by default, the element background is transparent. (the white or gray background comes from the browser window).
 
 You can add "a" to hsl or rgb, like `hsla(0, 100%, 50%, 0.05)` for semi-transparent pale pink or rgba(255, 0, 0, 0.5).
 
@@ -486,7 +486,7 @@ For hypertext, use `a` as the selector.
 
 We will work more on link status next time. https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Styling_links
 
-##### text-decoration (underline), vlink
+##### text-decoration (underline) 
 
 if you don't like the underline of the hyperlink, you can remove it by `text-decoration: none;`
 
@@ -494,7 +494,7 @@ if you don't like the underline of the hyperlink, you can remove it by `text-dec
           text-decoration: none;
      }
 
-and do more like adding a wavy line or a overline.
+and do more like adding a wavy line or an overline.
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration
 
@@ -558,7 +558,7 @@ If you are curious what other css properties you can control, check : https://de
 
 Now, you are ready to change the style of the contents. 
 
-I want you try to change the visual styles of your assignment02. Starting with the rough layout (but you may need to set up the background color with non-transparent one - so you can see the changes). Here are some of what you may want to try.
+I want you to try to change the visual styles of your assignment02. Starting with the rough layout (but you may need to set up the background color with a non-transparent color - so you can see the changes). Here are some of what you may want to try.
 
 *Layout (overall)*
 - Have a different background colors in header and footer from the main
@@ -575,7 +575,7 @@ I want you try to change the visual styles of your assignment02. Starting with t
 *Colors*
 - Have different font colors in hue, saturation, lightness
 - Change the opacity of the color (transparent) and see how the overlapped elements in mixed colors
-- (advanced) Apply a gradual changes in colors (=gradient), which may be great only if you use it properly.
+- (advanced) Apply a gradual change in colors (=gradient), which may be great only if you use it properly.
 
 Try and share the work (url) of what you made on CCLE forum. 
 
@@ -583,11 +583,11 @@ Try and share the work (url) of what you made on CCLE forum.
 
 ### assignment03: color contrast check
 
-You may realize that many of visual styles are not actually contributing to a better web-accessibility. But one of a few things that influence a perceivable interface and accessibility is about color "contrast". Here the importance is on the "contrast" not the color. that means, it doesn't matter if you use red or blue but how to use two colors enough contrasted from each other mostly in brightness (ex. big (lightness) contrast means one is close to white and the other is close to black). Therefore, whatever color you pick as stand-out (foreground color or focus), you will choose the background color that will make that foreground color more visible and distinguished. The basic tactic is to make the background less attentive, less saturated (= having less pigment). 
+You may realize that many visual styles are not actually contributing to a better web-accessibility. But one of a few things that influence a perceivable interface and accessibility is related to color "contrast". Here the importance is on the "contrast" not the color. that means, it doesn't matter if you use red or blue but how to use two colors sufficiently contrasted from each other, mostly in brightness (ex. big (lightness) contrast means one is close to white and the other is close to black). Therefore, whatever color you pick as stand-out (foreground color or focus), you will choose the background color that will make that foreground color more visible and distinguished. The basic tactic is to make the background less attentive, less saturated (= having less pigment). 
 
 Based on the design you made in activity, I want you to generate several color variations.
 
-- Make a website in dark mode. Which means, your background should be darker (lower in lightness) than your foreground objects like texts. (don't worry too much if you have the images that might have bright background in it and creates funny looking - we will handle it later).
+- Make a website in dark mode. Which means, your background should be darker (lower in lightness) than your foreground objects like texts. (don't worry too much if you have the images that might have a bright background in it and creates funny looking - we will handle it later).
 
 - Make an achromatic (grayscale) or monochromatic version for the extreme color blind situation. 
 
@@ -595,7 +595,7 @@ Based on the design you made in activity, I want you to generate several color v
 
 I want you to test the color-contrast of the original trial (= activity version) and report if it passed WCAG2.1 AA level (4.5:1 for text, 3:1 for large text and icons). You don't need to revise the original design.
 
-Then, as you develop the variations, I want you to check and revise your color-design-variations. You need to report the final version of the dark mode, mono/a-chromatic, and light mode with the evidence that they compliant with the WCAG2.1 color contrast requirement.
+Then, as you develop the variations, I want you to check and revise your color-design-variations. You need to report the final version of the dark mode, mono/a-chromatic, and light mode with the evidence that they arae compliant with the WCAG2.1 color contrast requirement.
 
 ---
 
@@ -611,7 +611,7 @@ https://colourcontrast.cc/
 
 https://contrast-ratio.com/
 
-https://contrast-ratio.com/
+
 
 If you generate color scheme/ palette by simulating/testing the accessibility:
 
@@ -625,11 +625,11 @@ And also, you can upload your work and publish it to check accessibility and see
 
 ### discussion: freedom of expression vs. dress code
 
-Let's share thoughts about "freedom of visual expression" -- if CSS is fashion statement of the website, can we say that it is a matter of taste so nobody can critique how the website would look like? (why not the rainbow background and star-dust cursor animation?) Or do you think in certain situation, there should be some levels of regulation (like a dress code in business) that keeps the websites too extreme in terms of visual style? 
+Let's share thoughts about "freedom of visual expression" -- if CSS is a fashion statement of the website, can we say that it is a matter of taste so nobody can critique how the website would look like? (why not the rainbow background and star-dust cursor animation?) Or do you think in a certain situation, there should be some levels of regulation (like a dress code in business) that keeps the websites too extreme in terms of visual style? 
 
 These videos are helpful (10 years old but still worth watching, if you haven't)
 
-[The Art of Web Design | Off Book | PBS Digital Studios](https://www.youtube.com/watch?v=3iVVM_DgWY4): The experts in this video explains very well about the interrelationship/ functions of html, css, and js.
+[The Art of Web Design | Off Book | PBS Digital Studios](https://www.youtube.com/watch?v=3iVVM_DgWY4): The experts in this video explain very well about the interrelationship/ functions of html, css, and js.
 
 [Is CSS and Website Design a Fashion Statement? | Idea Channel | PBS Digital Studios](https://www.youtube.com/watch?v=6akcfoJ05Aw): This video explains well about micro-effect of css as well as macro-effect in design/art. 
 
