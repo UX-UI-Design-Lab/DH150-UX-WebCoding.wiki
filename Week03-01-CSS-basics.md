@@ -224,7 +224,7 @@ select the multiples using `,` -- https://developer.mozilla.org/en-US/docs/Web/C
 
 #### basics of layout (unit)
 
-*location: top, left, right, bottom + z-index, and position*
+##### location: top, left, right, bottom and position
 
 I would like to put the div around in the different location of the browser. Let's have only the pink box. Now you can expect that there must be css properties that you can change the value for the new position. Let's try x=200px and y=200px. In css, the horizontal axis is either left right, vertical lis top or bottom. The reference point is, by default, the top and left corner. Imagine you pick up the box and put the top-left point on the coordinate (200, 200).
 
@@ -263,7 +263,7 @@ By default, `position: static; ` which means, it will show the element by the or
 
 Test the code and check the changes in the location of the pink box.
 
-*relative units (viewport width, height like vw, vh vs. %) and responsive layout*
+##### relative units (% and viewport width, height like vw, vh) and responsive layout
 
 When we talk about coordination (of the map), the most important thing to check is the unit - if we don't know that 1 means 1 meter or 1 feet, it gets really confusing to find the right position (and size). On screen, especially LCD screen, we have lots of tiny lamps - and in the old days, each lamp was considered as one unit (= pixel). Nowadays, the unit pixel (px) may not be exactly matching the physical LCDs but conceptually you may understand it is more of physical lamps. (-> so, sometimes they are not square, and that specific ratio is how the screen's physical dimension is). Therefore let's simply say px is a unit that is absolute, not changing by context (=whichever size the browser would be).
 
@@ -407,27 +407,148 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/padding
 
 #### basics of colors
 
-understanding color codes: by name, by hex, by rgb() (red-green-blue lights), or by hsl() (hue-saturation-lightness)
+##### how to use colors in codes 
 
-alpha (transparency - opacity)
+As we used in case of background-color, you can call the color by its name (or color keywords). An interesting fact is only 16 colors were in the old version HTML1, and there was no Orange! But now, we can pick more than 100+ colors by the name (keyword).
 
+https://developer.mozilla.org/en-US/docs/Web/CSS/background-color
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#color_keywords
+
+We can also use the old color code like hexadecimals (#FFFFFF) or by rgb() (red-green-blue light combination). I should say, however, it is not best intuitive for human (who knows #ef0658 is for which color???). First, we are not familar with additive color system (mixing lights, so if you turn all three Red, Green, Blue lamps on, it turns white. 
+
+To make this explanation long, which you may skip, all on means 11111111 (8 bits); it will make the number 15 which is F in hexadecimal, but you will use two bits (8 + 8 bits = 16) for 32bits color system, therefore FF, for turn on the Red. Next FF means turn on all Green, then the last two FF means turn on all Blue. It is hexadecimal (so with the special character # to say it is not the normal number but you may have a, b, c, d, f for 10, 11, 12, 13, 14, 15) and #FFFFFF is, therefore, WHITE. In the same way, of you turn off all, 00, #000000 means BLACK. 
+
+And when you write this FF in our decimal number, it is 255. So, a bit kindly you can use color with rgb function, rgb(255, 255, 255) means WHITE, rgb(0, 0, 0) means BLACK. 
+
+So, #FF0000 is turning on only Red lights, which can be said as rgb(255, 0, 0). So to be RED.
+#00FF00 is turning on only Green lights, which can be said as rgb(0, 255, 0). So to be GREEN.
+#0000FF is turning on only BLUE lights, which can be said as rgb(0, 0, 255). So to be BLUE.
+
+---
+
+But, it is not clear how much you mix to make a certain color, let's say orange. What would be RGB for Orange? There is no yellow, as you may simply think, orange = red + yellow, so it is not intuitively convertible to the RGB code. 
+
+To improve this situation, many other color codes have been developed. Particularly, web-developers use hue-saturation-lightness model. In this model, you can understand the color as hue (https://www.w3schools.com/colors/colors_wheels.asp). We can make a variation on saturation (how intensively you want to show that hue, ex. 100% highly-saturated red like cardinal vs. 20% less saturated red like murky-cement red) and make it like pink by adjusting brightness (= lightness, luminosity interchangeable in this context).  
+
+https://www.w3schools.com/colors/colors_hsl.asp
+
+https://en.wikipedia.org/wiki/HSL_and_HSV
+
+To use hsl(), you just need to remember the color wheel, 
+
+- HUE: starting from red(hue=0), moving to green (hue=120, one third of 360deg circle), then to blue (hue=240, the second third of 360deg). 
+- Saturation: 100% is the pure intensity of that HUE, 0% means gray.
+- Lightness: 50% is the original, higher than 50% will turn to pale (pastel tone), lower will make it dark to black.
+
+     background-color: hsl(60, 100%, 50%);
+
+##### alpha (transparency - opacity)
+
+The other factor that influence the perception of color is transparency - how much you want to mix up with the colors from the underneath. you can make the element transparent using css opacity property (0 is for transparent, 1 is for opaque):
+  
+     opacity: 0;
+
+Also, you can use "transparent" as a color name
+
+     background-color: transparent;
+
+which, by the way, not very efficient because by default, the element background is transparent. (the white or gray background comes from browser window).
+
+You can add "a" to hsl or rgb, like `hsla(0, 100%, 50%, 0.05)` for semi-transparent pale pink or rgba(255, 0, 0, 0.5).
+
+     background-color: hsla(0, 100%, 50%, 0.05);
+
+By adjusting alpha, you can make the color blended into the background. 
 
 ---
 
 #### basics of font + icon
 
-font colors
+##### font colors
 
-hypertext style: decoration (underline), vlink
+By default, the html will show black for the text. If you want to change the font color, use `<color>` (because in the beginning of html, text/font are the only thing you can change the color. 
 
-font family
+      h1 {
+           color: darkgray;
+      }
 
-(extra) icon fonts
+      p {
+           color: hsl(240, 50%, 20%);
+      }
 
+For hypertext, use `a` as the selector.
+
+     a {
+           color: hsla(330, 75%, 75%, 0.9);
+       }
+
+
+We will work more on link status next time. https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Styling_links
+
+##### text-decoration (underline), vlink
+
+if you don't like the underline of the hyperlink, you can remove it by `text-decoration: none;`
+
+     a {
+          text-decoration: none;
+     }
+
+and do more like adding a wavy line or a overline.
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration
+
+
+##### font family
+
+If you want to have a different font family, find what you link here: https://fonts.google.com/
+
+- Supposed that I want to use this font: https://fonts.google.com/specimen/Yanone+Kaffeesatz
+- select the styles (ex. semi-bold 600, 700)
+- open "view your selected families" icon (on the right top, an icon with three squares)
+- copy the code in the first gray box (link) and paste it inside `<head>`
+- copy the code in the second gray box (font-family: ...) and paste it inside of your css selector code { ... }
+
+     <head> 
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+       <link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@600;700&display=swap" rel="stylesheet">
+     </head>
+
+     <style>
+          a {
+            font-family: 'Yanone Kaffeesatz', sans-serif;
+            text-decoration: none;
+            color: hsla(330, 75%, 75%, 0.9);
+          }
+
+     </style>
+     <body>
+          <a href="https://getty.edu" target="_blank"> Getty </a>
+
+     .....
+
+
+##### font family
+
+You can change the font-size as well. 
+          
+          font-size: 16px;
+
+when you see **em** in size, it means the current browser's default font size would be considered as a unit (1em). Most likely your browser has the default font size as 16px, and it would be considered as 1em. That means, if you want to make the font-size twice bigger than the default font-size, you can use `font-size: 2em;`
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/font-size
+
+##### (extra) icon fonts
+
+You can find some useful icons here: https://fonts.google.com/icons
+
+Especially for the social icon, this site would be helpful: https://fontawesome.com/v5.15/icons?d=gallery&p=2&q=Social
+(I will demonstrate the way to replace the social icons, in a bit simpler way)
 
 ---
-If you are curious what other css properties you can control, check : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference
 
+If you are curious what other css properties you can control, check : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference
 
 ---
 
@@ -477,10 +598,38 @@ Then, as you develop the variations, I want you to check and revise your color-d
 
 ---
 
+### how to check color-contrast
+
+When you have two colors (bg vs. fg), you can use one of those (and there are so many checkers):
+
+https://webaim.org/resources/contrastchecker/
+
+https://coolors.co/contrast-checker/112a46-acc8e5
+
+https://colourcontrast.cc/
+
+https://contrast-ratio.com/
+
+https://contrast-ratio.com/
+
+If you generate color scheme/ palette by simulating/testing the accessibility:
+
+https://color.adobe.com/create/color-accessibility
+ 
+https://material.io/resources/color/#!/?view.left=0&view.right=0
+
+And also, you can upload your work and publish it to check accessibility and see if there were any warning/errors on color-contrast.
+
+---
+
 ### discussion: freedom of expression vs. dress code
 
-https://www.youtube.com/watch?v=3iVVM_DgWY4
+Let's share thoughts about "freedom of visual expression" -- if CSS is fashion statement of the website, can we say that it is a matter of taste so nobody can critique how the website would look like? (why not the rainbow background and star-dust cursor animation?) Or do you think in certain situation, there should be some levels of regulation that keeps the websites too extreme in terms of visual style? 
 
-https://www.youtube.com/watch?v=6akcfoJ05Aw
+These videos are helpful (10 years old but still worth watching, if you haven't)
+
+[The Art of Web Design | Off Book | PBS Digital Studios](https://www.youtube.com/watch?v=3iVVM_DgWY4): The experts in this video explains very well about the interrelationship/ functions of html, css, and js.
+
+[Is CSS and Website Design a Fashion Statement? | Idea Channel | PBS Digital Studios](https://www.youtube.com/watch?v=6akcfoJ05Aw): This video explains well about micro-effect of css as well as macro-effect in design/art. 
 
 ---
