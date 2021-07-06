@@ -554,7 +554,7 @@ If you are curious what other css properties you can control, check : https://de
 ---
 
 
-### activity: changing html element styles: color, font/typography, layout(basic)
+### activity: change html element styles: color, font/typography, layout(basic)
 
 Now, you are ready to change the style of the contents. 
 
@@ -625,7 +625,7 @@ And also, you can upload your work and publish it to check accessibility and see
 
 ### discussion: freedom of expression vs. dress code
 
-Let's share thoughts about "freedom of visual expression" -- if CSS is fashion statement of the website, can we say that it is a matter of taste so nobody can critique how the website would look like? (why not the rainbow background and star-dust cursor animation?) Or do you think in certain situation, there should be some levels of regulation that keeps the websites too extreme in terms of visual style? 
+Let's share thoughts about "freedom of visual expression" -- if CSS is fashion statement of the website, can we say that it is a matter of taste so nobody can critique how the website would look like? (why not the rainbow background and star-dust cursor animation?) Or do you think in certain situation, there should be some levels of regulation (like a dress code in business) that keeps the websites too extreme in terms of visual style? 
 
 These videos are helpful (10 years old but still worth watching, if you haven't)
 
