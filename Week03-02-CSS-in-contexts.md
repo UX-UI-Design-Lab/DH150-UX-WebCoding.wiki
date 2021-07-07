@@ -28,7 +28,7 @@ We covered the text-decoration - how to remove the underline from the default se
      } 
 
 This `:hover` is pseudo-class: https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes
-Another pseudo-class you may want to try is :focus, when the element has a focus (especially by tab operation), you can make it more visible. 
+Another pseudo-class you may want to try is `:focus`, when the element has a focus (especially by tab operation), you can make it more visible. 
 
      a {
             color: orange;
@@ -49,6 +49,8 @@ Test the preview and try the tab to access the contents; check how the focus is 
 ----
 
 #### CSS pseudo-element, ::before, ::after
+
+
 
 ----
 
