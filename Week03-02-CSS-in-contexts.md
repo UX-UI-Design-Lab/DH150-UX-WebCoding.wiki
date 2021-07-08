@@ -152,5 +152,10 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/transform
 
 Discussion: bad animation effects
 
-I want you to do some research about when the animation effect is helpful (ex. dyslexia) and when it can be disturbing or harmful (ex. blinking, the case of pokemon movie). Share what you found/learned. 
+I want you to do some research about when the animation effect is helpful (ex. to explain dyslexia) and when it can be disturbing or harmful (ex. blinking, the case of pokemon). Share what you found/learned. 
  
+https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon#Strobe_lights
+
+https://www.dezeen.com/2017/09/15/josh-penn-awareness-dyslexia-kinetic-typography-animation-graduates/
+
+https://www.creativebloq.com/typography/examples-kinetic-typography-11121304
