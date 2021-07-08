@@ -53,7 +53,7 @@ Test the preview and try the tab to access the contents; check how the focus is 
 CSS is mainly for styling (visual), but in specific situation, you can add the element.
 For example, if you want to add/change a special mark before or after, it is useful. I would like to have a little badge saying "new" but I don't want to disturb the main text contents with "new" badges, I can add it by ::after (or ::before) without influencing html structure (DOM). 
 
-Supposed that I have `<h2> Search Tools and Databases </h2>` in `<body>`. I can add "new" badge after <h2> element(s) like this:
+Supposed that I have `<h2> Search Tools and Databases </h2>` in `<body>`. I can add "new" badge after `<h2>` element(s) like this:
 
       <style>
           ...
