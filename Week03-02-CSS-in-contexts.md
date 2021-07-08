@@ -50,6 +50,42 @@ Test the preview and try the tab to access the contents; check how the focus is 
 
 #### CSS pseudo-element, ::before, ::after
 
+CSS is mainly for styling (visual), but in specific situation, you can add the element.
+For example, if you want to add/change a special mark before or after, it is useful. I would like to have a little badge saying "new" but I don't want to disturb the main text contents with "new" badges, I can add it by ::after (or ::before) without influencing html structure (DOM). 
+
+Supposed that I have `<h2> Search Tools and Databases </h2>` in `<body>`. I can add "new" badge after <h2> element(s) like this:
+
+      <style>
+          ...
+          h2::after {
+               content: "new";
+               background-color: yellow;
+               color: darkblue;
+               font-size: 0.5em;
+               border-radius: 10px;
+          }
+ 
+When you check the inspect > elements, you can see only ::after under h2, but won't be able to know by html, what that ::after is about.
+
+![css after demo of new!](after-demo-screenshot.png)
+
+With `::after`, the element (but not-a-real-html element, so pseudo) can be added as the last child of that block of content. 
+With `::before`, the pseudo element will be inserted as the first child.
+
+If you are interested in the different style for the bullet point (of the list), you can use `::marker`
+
+          ul li::marker {
+            color: red;
+            font-size: 1.5em;
+          }
+
+More examples may be demonstrated. 
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/::after
+
+https://css-tricks.com/almanac/selectors/m/marker/
+
+https://css-tricks.com/almanac/selectors/a/after-and-before/ 
 
 
 ----
