@@ -92,6 +92,62 @@ https://css-tricks.com/almanac/selectors/a/after-and-before/
 
 #### CSS animation, transition (+ some more css functions just for fun)
 
+I will work with you one by one to make some fun animation. Either you will share your code-editing and we can help, or you will tell me your idea and I can do the coding - but it should be very interactive so I want you to be with me and ready to share your screen and your thoughts.
+
+We apply `animation:` in `<style>`, for example:
+
+     h1 {
+       ...
+       animation-duration: 1s;
+       animation-timing-function: ease;
+       animation-delay: 0s;
+       animation-iteration-count: 3;
+       animation-name: moveIT;
+       ...
+     }
+
+`animation-duration` and the `animation-name` is only mandatory part. I used "moveIT" as the name of the animation (and will define it later). You can also write the code with short-hand, everything put together in one line but only separated by space. (IMPORTANT: The order matters!)
+
+     h1 {
+       ...
+       animation: 1s ease 0s 3 moveIT;
+       ...
+     }
+
+AND, you should explain the specifics about how you want to make the element be animated. The animation is make a visual changes - and every "change" has at least two states, the original/ before/ from for 0% in timeline vs. end/after/ to for 100% in timeline. You need to describe that what is the initial state and what is the end state (with changes in CSS properties).
+
+     from { opacity: 1; }
+     to { opacity: 0; }
+
+Can you guess what this animation would do?
+
+You will put that states information inside the custom-function `@keyframes` - don't forget "s", you need at least TWO keyframes to make a change.
+
+     @keyframes moveIT {
+          from { opacity: 1; }
+          to { opacity: 0; }
+     }
+
+Usually I put this `@keyframes` in the very last part of `<style>` (or some people prefer to have it right after the css selector code with `animation: ...`.
+
+---
+
+The basic css animation properties:
+- https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations
+- https://developer.mozilla.org/en-US/docs/Web/CSS/animation
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
+
+---
+
+You can use any of these animatable properties: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties
+(it is being updated so frequently, mostly adding more - I don't recommend you to use, yet, the properties with moz- which are experimental with firefox browsers so may not work in the other browsers.)
+
+So, basically you can change colors (and filters), size, shapes (we will do more next week with buttons) and some "transform".
+
+The `transform()` is css function you can use to change the position by translation on x, y, z-axis, size by scale(), and rotate(). 
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/transform 
+
 ----
 
 Discussion: bad animation effects
