@@ -67,7 +67,7 @@ Supposed that I have `<h2> Search Tools and Databases </h2>` in `<body>`. I can 
  
 When you check the inspect > elements, you can see only ::after under h2, but won't be able to know by html, what that ::after is about.
 
-![css after demo of new!](after-demo-screenshot.png)
+![css after demo of new!](https://UX-UI-Design-Lab.github.io/DH150-UX-WebCoding/after-demo-screenshot.png)
 
 With `::after`, the element (but not-a-real-html element, so pseudo) can be added as the last child of that block of content. 
 With `::before`, the pseudo element will be inserted as the first child.
