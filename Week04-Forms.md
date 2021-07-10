@@ -42,10 +42,8 @@ It is interesting to see that how many blues thy used!
 
 Let's use that blue #1a47b8; as button background. And if I use white - the contrast ratio seems very good, over 7:1 (WCAG2.1 AAA level) https://contrast-ratio.com/#white-on-%231a47b8 
 
-I will use blue #4b77e4; for a hyperlink over the white background, but use the blue-background + white label when it hovered.
-
      a {
-          color: #4b77e4;
+          color: #1a47b8;
      }
 
      a:hover {
@@ -60,8 +58,18 @@ and also, when it is focused
           color: white;
      }
 
+This is the starting point how much we want to decorate the style of hyperlink that looks more "clickable".
+
+---
+
+
+
 ### CSS border, filters, cursors, visibility
 
+
+
 ### activity: buttons
+
+https://stackoverflow.com/questions/2906582/how-to-create-an-html-button-that-acts-like-a-link
 
 ### javascript and HTML DOM
