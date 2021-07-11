@@ -164,9 +164,17 @@ For the advanced code for border-radius, please check the reference (CSS Secret 
 
 ---
 
+#### border
 
+Beyond this `-radius`, you can do more with border. On the very top view, `border` is a css property to set the outline. The basic values you can start to setup the border are border-width (ex. 1px), border-style (ex. solid, default none), and border-color (ex. black). 
 
-### activity: buttons
+      border: 1px solid hsla(223, 50%, 50%, 0.5);
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/border
+
+---
+
+### activity: create your own button style(s)
 
 by making `<a>` hyperlink look more clickable 
 by using `<button>`
