@@ -201,7 +201,7 @@ You can also make the shadow effect by using CSS property `filter: drop-shadow()
 
 The difference is about no use of the spread parameter, you will set 1px 1px (x and y offset) and 2px blurf effect and the color.
 
-`` The function accepts a parameter of type <shadow> (defined in CSS3 Backgrounds), with the exception that the inset keyword and spread parameter are not allowed. This function is similar to the more established box-shadow property; the difference is that with filters, some browsers provide hardware acceleration for better performance.`` https://developer.mozilla.org/en-US/docs/Web/CSS/filter
+> The function accepts a parameter of type <shadow> (defined in CSS3 Backgrounds), with the exception that the inset keyword and spread parameter are not allowed. This function is similar to the more established box-shadow property; the difference is that with filters, some browsers provide hardware acceleration for better performance. https://developer.mozilla.org/en-US/docs/Web/CSS/filter
 
 More details of the difference between box-shadow vs. filter:drop-shadow() can be found here.
 
