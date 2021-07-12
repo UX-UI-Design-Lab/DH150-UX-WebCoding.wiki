@@ -3,7 +3,6 @@ Objectives:
 2. CSS border, filters, cursors, visibility
 3. Activity: buttons
 4. Assignment04: tab-index
-5. input forms
 
 ---
 
@@ -230,14 +229,57 @@ CSS secrete Ch.29 Picking the right cursor
 
 #### icon buttons
 
-I will show you how you can convert the social media links into icon buttons (and eventually you need to make them clickable to go to the relevant site). 
+- I will show you how you can convert the social media links into icon buttons (and eventually you need to make them clickable to go to the relevant site). 
+- and let's make a search icon button
 
---
+---
 
 #### visibility
 
-Let's finish our "skip to content" project. 
-In
+Let's finish our "skip to content" - you may have been curious that how the "skip to content" doesn't show but appears only when it is focused?
+
+There are several css code you can use to hide the elements.
+
+0) `opacity: 0;`
+Yes, you can hide it by making transparent! but it may be ghosty if you make the interactive elements as transparent. (not recommended for usability)
+
+1) `visibility: hidden;`
+This is an old technique that works for the old versions of the browser (like internet explore). It keeps the space but just not shows the element (so a blank big space appear). It may feel like `opacity:0`. >>
+
+2) `display: none;`
+Some old browsers cannot handle this code, the element (and its space) disappears and other next elements will fill in the space. 
+
+3) `position: absolute; left: -10000000px; top: -10000000px; z-index: -9999999;`
+move the element out of sight (positioning out of browser's visible area, that means somewhere in the negative coordinate on left and top (above the browser). Or, use z-index (very far far away deep). 
+
+4) `width: 1px; height: 1px;`
+and also you can make it really tiny, not so easy to spot, like tiny one pixel square. 
+
+5) color trick? same color as background (like transparent?)
+
+any other ideas?
+
+We will try webAIM's recommendation:
+
+     .myButton {
+          position:absolute;
+          left:-10000px;
+          top:auto;
+          width:1px;
+          height:1px;
+          overflow:hidden;
+     }
+ 
+     .muButton:focus {
+          position:static;
+          width:auto;
+          height:auto;
+          /* add the rest of css code */
+     }
+
+https://webaim.org/techniques/css/invisiblecontent/
+
+If you are curious about "auto", check this: https://ishadeed.com/article/auto-css/
 
 ---
 
@@ -272,12 +314,10 @@ The goal of this week is to polish the interface, especially key navigations wit
 
 https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex
 
----
+- All interactive content should be accessible via a keyboard interface.
+- The tab order should have the same structure as reading a book. It should be from left to right from top to bottom.
+- The keyboard focus should be visible for all sighted users.
+- Verify that keyboards can navigate and interact with the web page on their own without the use of a mouse.
 
-### More input forms
 
-- search box with search button or magnifier icon
-- input box with submit to subscribe the newsletter
-- toggle/radio button (dark vs. light mode)
-- check boxes
 
