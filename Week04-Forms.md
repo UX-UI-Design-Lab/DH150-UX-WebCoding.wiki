@@ -2,8 +2,8 @@ Objectives:
 1. Review a:focus and :hover
 2. CSS border, filters, cursors, visibility
 3. Activity: buttons
-4. Basics of input forms
-5. Assignment04: tab-index
+4. Assignment04: tab-index
+5. input forms
 
 ---
 
@@ -164,7 +164,7 @@ For the advanced code for border-radius, please check the reference (CSS Secret 
 
 ---
 
-#### border
+#### border and shadow
 
 Beyond this `-radius`, you can do more with border. On the very top view, `border` is a css property to set the outline. The basic values you can start to setup the border are border-width (ex. 1px), border-style (ex. solid, default none), and border-color (ex. black). 
 
@@ -174,19 +174,110 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/border
 
 ---
 
+The other way to make the element outstanding is with 3D (or 2.5D) effect. The common technique is to add a drop-shadow so it feels like floating on the screen (toward you). Technically speaking by z-index order (which I will explain later when we cover visibility), you place the item over the shadow effect.
+
+`box-shadow` is a css property to help you to add such effect (cf. there is text-shadow as well, but I honestly don't recommend you to use it due to the legibility issue, that makes the text hard for users to recognize.)
+
+When you make a shadow, here is what happens. First, you will copy the shape; turn the copied shape to black silhouette (very simply speaking) and put it behind of the shape; push the shadow a bit (= offset) to make that shadow noticeable; may need to skew or distort the shape into the opposite direction to the source of light (ex. so under the sunlight your shadow is under your feet but due to the ground it is shorten/skewed in shape); blur the shadow (to add the reflection); and spread smudge the shape. 
+
+In css, if I want to make a shadow, 1px pushed to rightward (x-offset) horizontally, 1px pushed to downward (y-offset) vertically; blur very subtle 2px; and spread it 2.5px; by black shadow:
+
+      box-shadow: 1px 1px 2px 2.5px black;
+
+I recommend to apply the semi-transparent color by using hsla() or rgba(), so you can blend the shadow into the background and make the button look more natural. I would use the button color and make it a bit darker and a bit transparent.
+
+     box-shadow: 1px 1px 2px 2px hsla(223, 50%, 20%, 0.5);
+
+You can adjust the blur and alpha level to make the shadow look softer. 
+
+Check the more options here -- https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow
+
+`filter: drop-shadow()`
+
+You can also make the shadow effect by using CSS property `filter: drop-shadow()`:
+
+     filter: drop-shadow(1px 1px 2px hsla(223, 50%, 20%, 0.5));
+
+The difference is about no use of the spread parameter, you will set 1px 1px (x and y offset) and 2px blurf effect and the color.
+
+`` The function accepts a parameter of type <shadow> (defined in CSS3 Backgrounds), with the exception that the inset keyword and spread parameter are not allowed. This function is similar to the more established box-shadow property; the difference is that with filters, some browsers provide hardware acceleration for better performance.`` https://developer.mozilla.org/en-US/docs/Web/CSS/filter
+
+More details of the difference between box-shadow vs. filter:drop-shadow() can be found here.
+
+https://stackoverflow.com/questions/39575894/why-does-box-shadow-look-different-than-filter-drop-shadow
+
+---
+
+#### [extra] filters & blending
+
+You can do quite interesting (photoshop) effects with filters - like adjusting brightness, contrast, saturation, grayscale, monochromatic(sepha) and changing the color temperature by hue-rotate and inverted. 
+
+You can blend the several layers of backgrounds and have quite a similar effect to using photoshop.
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/background-blend-mode
+
+---
+
+#### [extra] cursors
+
+If helpful, you can change the cursor when the mouse over the item. (You can use your own little shape/image for cursor and also not to show the cursor by setting `cursor: none;`
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/cursor
+
+CSS secrete Ch.29 Picking the right cursor
+
+---
+
+#### icon buttons
+
+I will show you how you can convert the social media links into icon buttons (and eventually you need to make them clickable to go to the relevant site). 
+
+--
+
+#### visibility
+
+Let's finish our "skip to content" project. 
+In
+
+---
+
 ### activity: create your own button style(s)
 
+I want you to try to make a simple button design as activity01. Please start with your "skip to content" of your assignment03.html
+
+- apply the background-color to make it stand-out; adjust the text color accordingly (check color contrast)
+- apply border, border-radius to make the look-n-feel friendly and easy to understand
+- apply box-shadow or filter:drow-shadow() to add a shadow effect
+- apply padding and margin to make the button look less busy or squeezed
+- apply :focus and :hover to make the link more clickable for the context of mouse or keyboard navigation
+- make the "skip to content" button not visible on the site at first, but show when it got the keyboard focus (tab).
+
+Rename the work as activity04-01.html, publish it via github and submit the url.
+
+---
+
+
+ 
 by making `<a>` hyperlink look more clickable 
 by using `<button>`
 by making button by using `<input type="button">`
 
 https://stackoverflow.com/questions/2906582/how-to-create-an-html-button-that-acts-like-a-link
 
-### More input forms
-
-
-
+---
 
 ### tab-index
 
 The goal of this week is to polish the interface, especially key navigations with tab-index (and focus). 
+
+https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex
+
+---
+
+### More input forms
+
+- search box with search button or magnifier icon
+- input box with submit to subscribe the newsletter
+- toggle/radio button (dark vs. light mode)
+- check boxes
+
