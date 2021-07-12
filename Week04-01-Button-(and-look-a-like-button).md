@@ -10,6 +10,8 @@ To start with, I would like to check your experience of interface design in colo
 
 ---
 
+https://www.w3.org/WAI/WCAG21/quickref/#use-of-color
+
 About color contrast, what was your tactic to choose the color-pairs (background vs. foreground) by considering web-accessibility? What did you learn about the contrast-ratio 4.5:1, was it easy to satisfy the ratio? (or not?) Which tool(s) did you used? Any review on the tools?
 
 ---
@@ -217,23 +219,6 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/background-blend-mode
 
 ---
 
-#### [extra] cursors
-
-If helpful, you can change the cursor when the mouse over the item. (You can use your own little shape/image for cursor and also not to show the cursor by setting `cursor: none;`
-
-https://developer.mozilla.org/en-US/docs/Web/CSS/cursor
-
-CSS secrete Ch.29 Picking the right cursor
-
----
-
-#### icon buttons
-
-- I will show you how you can convert the social media links into icon buttons (and eventually you need to make them clickable to go to the relevant site). 
-- and let's make a search icon button
-
----
-
 #### visibility
 
 Let's finish our "skip to content" - you may have been curious that how the "skip to content" doesn't show but appears only when it is focused?
@@ -283,7 +268,7 @@ If you are curious about "auto", check this: https://ishadeed.com/article/auto-c
 
 ---
 
-### activity: create your own button style(s)
+### activity1: create your own button style(s)
 
 I want you to try to make a simple button design as activity01. Please start with your "skip to content" of your assignment03.html
 
@@ -298,19 +283,26 @@ Rename the work as activity04-01.html, publish it via github and submit the url.
 
 ---
 
+#### activity2: Icon buttons
 
- 
-by making `<a>` hyperlink look more clickable 
-by using `<button>`
-by making button by using `<input type="button">`
-
-https://stackoverflow.com/questions/2906582/how-to-create-an-html-button-that-acts-like-a-link
+- I will show you how you can convert the social media links into icon buttons (and eventually you need to make them clickable to go to the relevant site). 
+- and let's make a search icon button
 
 ---
 
-### tab-index
+### Keyboard accessible (tab-index, tab-orders)
 
 The goal of this week is to polish the interface, especially key navigations with tab-index (and focus). 
+
+https://webaim.org/techniques/keyboard/#testing
+
+https://www.w3.org/WAI/WCAG21/quickref/#keyboard-accessible
+
+#### tab-orders
+
+![Tab Order Structure from CSUN Universal Design Center](https://www.csun.edu/sites/default/files/taborder.jpg)
+
+#### tab-index
 
 https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex
 
@@ -319,5 +311,40 @@ https://developers.google.com/web/fundamentals/accessibility/focus/using-tabinde
 - The keyboard focus should be visible for all sighted users.
 - Verify that keyboards can navigate and interact with the web page on their own without the use of a mouse.
 
+
+---
+
+
+[side note]
+
+If you are familiar with `<form>`, you know that there are other semantic elements you can use for the clickable items. 
+ 
+- by making `<a>` hyperlink look more clickable >> this actually makes a "look-a-like" button
+- by using `<button>`
+- by making button by using `<input type="button">`
+
+
+https://stackoverflow.com/questions/2906582/how-to-create-an-html-button-that-acts-like-a-link
+
+---
+
+#### [extra] cursors
+
+If helpful, you can change the cursor when the mouse over the item. (You can use your own little shape/image for cursor and also not to show the cursor by setting `cursor: none;`
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/cursor
+
+CSS secrete Ch.29 Picking the right cursor
+
+
+---
+
+
+### More input forms
+
+- search box with search button or magnifier icon
+- input box with submit to subscribe the newsletter
+- toggle/radio button (dark vs. light mode)
+- check boxes
 
 
