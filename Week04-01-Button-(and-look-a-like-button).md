@@ -229,7 +229,7 @@ There are several css code you can use to hide the elements.
 Yes, you can hide it by making transparent! but it may be ghosty if you make the interactive elements as transparent. (not recommended for usability)
 
 1) `visibility: hidden;`
-This is an old technique that works for the old versions of the browser (like internet explore). It keeps the space but just not shows the element (so a blank big space appear). It may feel like `opacity:0`. >>
+This is an old technique that works for the old versions of the browser (like internet explore). It keeps the space but just not shows the element (so a blank big space appear). It may feel like `opacity:0`.
 
 2) `display: none;`
 Some old browsers cannot handle this code, the element (and its space) disappears and other next elements will fill in the space. 
@@ -340,7 +340,7 @@ CSS secrete Ch.29 Picking the right cursor
 ---
 
 
-### More input forms
+### More input forms (for the next class)
 
 - search box with search button or magnifier icon
 - input box with submit to subscribe the newsletter
