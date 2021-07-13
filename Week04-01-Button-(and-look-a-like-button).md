@@ -290,6 +290,12 @@ Rename the work as activity04-01.html, publish it via github and submit the url.
 
 ---
 
+#### side menu/ nav bar
+
+I may show, if have time, a demo on side menu or nav bar by showing and hiding (or sliding, collapsing transition). 
+
+---
+
 ### Keyboard accessibility (tab-index, tab-orders)
 
 The goal of this week is to polish the interface, especially key navigations with tab-index (and focus). 
@@ -333,7 +339,7 @@ https://developers.google.com/web/fundamentals/accessibility/focus/using-tabinde
 
 4) Check keyboard accessibility of your work (ex. assignment04.html) with the listed items in #1. [add on to the audit template above, column L - M]  And revise your work if you detected any issue. 
 - If the tab-order is not natural, move the html elements to change the focus order 
-- If the element doesn’t need to be focused, use tab-index = -1; if the element needs to be focused (but it is not working), use tab-index: 0.
+- If the element doesn’t need to be focused, use tab-index = -1; if the element needs to be focused (but it is not working), use 0 for tab-index.
 
 5) Add a short summary in the footnote (footer) in assignment04.html about keyboard accessibility audit result and provide the link to the audit sheet. Update assignment04.html in the github repository and the keyboard accessibility audit report (the original vs. your revision).
 
