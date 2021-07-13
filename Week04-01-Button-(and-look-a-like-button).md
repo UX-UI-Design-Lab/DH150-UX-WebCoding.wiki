@@ -34,7 +34,7 @@ I will test with the "skip to content" hyperlink.
 
 I reviewed the getty front page (https://getty.edu/) - the logo is luckily black and white. And it seems that they used blue as the focus color (or hyperlinks) mainly. When you inspect the element, you can find the relevant css code when you open the styles tab (usually there are several windows below the html code - see the screenshot below).
 
-![how to check elements > styles](#)
+![how to check elements > styles](https://ux-ui-design-lab.github.io/DH150-UX-WebCoding/Getty-Blues.png)
 
 It is interesting to see that how many blues they used!
 
