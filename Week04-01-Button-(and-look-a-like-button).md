@@ -335,7 +335,7 @@ https://developers.google.com/web/fundamentals/accessibility/focus/using-tabinde
 - If the tab-order is not natural, move the html elements to change the focus order 
 - If the element doesn’t need to be focused, use tab-index = -1; if the element needs to be focused (but it is not working), use tab-index: 0.
 
-5) Add a short summary in the footnote (footer) in assignment04.html about keyboard accessibility audit result and provide the link to the audit sheet. Update assignment04.html in the github repository and the keyboard accessibility audit report (the original vs. your revision.)
+5) Add a short summary in the footnote (footer) in assignment04.html about keyboard accessibility audit result and provide the link to the audit sheet. Update assignment04.html in the github repository and the keyboard accessibility audit report (the original vs. your revision).
 
 ---
 
