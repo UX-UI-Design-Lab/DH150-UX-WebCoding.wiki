@@ -290,7 +290,7 @@ Rename the work as activity04-01.html, publish it via github and submit the url.
 
 ---
 
-### Keyboard accessible (tab-index, tab-orders)
+### Keyboard accessibility (tab-index, tab-orders)
 
 The goal of this week is to polish the interface, especially key navigations with tab-index (and focus). 
 
@@ -299,6 +299,8 @@ https://webaim.org/techniques/keyboard/#testing
 https://www.w3.org/WAI/WCAG21/quickref/#keyboard-accessible
 
 #### tab-orders
+
+Tab-order (focus-order) is expected to follow the (western) reading order. left to right, top to bottom.
 
 ![Tab Order Structure from CSUN Universal Design Center](https://www.csun.edu/sites/default/files/taborder.jpg)
 
@@ -311,6 +313,29 @@ https://developers.google.com/web/fundamentals/accessibility/focus/using-tabinde
 - The keyboard focus should be visible for all sighted users.
 - Verify that keyboards can navigate and interact with the web page on their own without the use of a mouse.
 
+---
+
+### Assignment04
+
+1) Open your choice of museum site (the original) and audit the tab-order. Make a copy of [this audit template](https://docs.google.com/spreadsheets/d/1eJNCR6HMJxP2lbZgVgavF1oYyHa-s46HGOLAU_4JiwI/edit?usp=sharing) and fill in your evaluation
+
+2) Choose one design variation from assignment03 (ex. light-mode) and add interactive items.
+- Add all hyperlinks/buttons from the original and test if the links work
+- Organize/Optimize nav/menu/side-menu items and add the relevant link to the original site’s subpages (You won’t make those subpages, just link to the original ones)
+- Add the link to the contact details (ex. tel and email, google map for the location)
+- Add the link to the social icons
+- Do not need to add the links for next/previous
+
+3) Apply proper css codes for the visual (focus) styles of the interactive items
+- Apply text-decoration and color to the hypertext in text 
+- Apply background-color and border radius to the button (or any hyperlink that works as button) and make sure to check the contrast ratio.
+- Apply distinguishable borders and shadow effect by using either box-shadow or filter:drop-shadow() to :focus 
+
+4) Check keyboard accessibility of your work (ex. assignment04.html) with the listed items in #1. [add on to the audit template above, column L - M]  And revise your work if you detected any issue. 
+- If the tab-order is not natural, move the html elements to change the focus order 
+- If the element doesn’t need to be focused, use tab-index = -1; if the element needs to be focused (but it is not working), use tab-index: 0.
+
+5) Add a short summary in the footnote (footer) in assignment04.html about keyboard accessibility audit result and provide the link to the audit sheet. Update assignment04.html in the github repository and the keyboard accessibility audit report (the original vs. your revision.)
 
 ---
 
