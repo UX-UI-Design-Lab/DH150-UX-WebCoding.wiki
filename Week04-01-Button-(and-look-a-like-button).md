@@ -283,10 +283,10 @@ Rename the work as activity04-01.html, publish it via github and submit the url.
 
 ---
 
-#### activity2: Icon buttons
+#### Icon buttons
 
 - I will show you how you can convert the social media links into icon buttons (and eventually you need to make them clickable to go to the relevant site). 
-- and let's make a search icon button
+- and if we have time, let's make a search icon button 
 
 ---
 
