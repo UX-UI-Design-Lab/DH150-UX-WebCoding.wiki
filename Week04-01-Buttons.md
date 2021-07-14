@@ -319,6 +319,11 @@ https://developers.google.com/web/fundamentals/accessibility/focus/using-tabinde
 - The keyboard focus should be visible for all sighted users.
 - Verify that keyboards can navigate and interact with the web page on their own without the use of a mouse.
 
+For more examples: 
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex
+
+https://www.tpgi.com/using-the-tabindex-attribute/
 ---
 
 ### Assignment04
