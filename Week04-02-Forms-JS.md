@@ -41,6 +41,57 @@ The elements you can include in `<form>` box are: `<button>`, `<fieldset>`, `<in
 
 https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/elements
 
+`<input>` can cover almost everthing listed above by its attribute type. 
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input
+
+Let's try one! The most frequently used case would be search. Maybe we can have fun to make a google like search site (of course it is fake, for markup only). So, I will put the basic layout of the information. 
+
+     <html>
+     <head> </head>
+     <style> </style>
+       <body>
+
+         <h1> Goooogle </h1>
+         <input> search anything </input>
+         <button> submit </button>
+
+       <script> </script>
+       </body>
+     <html>
+
+It has the brand title, and input box, and a button! But let's make it look better (some css style - will mimic the google site). I will wrap `h1`, `input`, and `button` with `div` so that they can move them as one box. Then, pull that box down located in the center of the screen. This is a useful css code when you want to place the item centered (horizontal + vertical). 
+
+     #searchBox {
+       position: absolute;
+       top: 50%;
+       left: 50%;
+       transform: translate(-50%, -50%);
+     }
+
+But, I feel it looks heavy - so I will pull the searchBox up. and make all center-aligned.
+
+     #searchBox {
+       position: absolute;
+       top: 50%;
+       left: 50%;
+       transform: translate(-50%, -100%);
+
+       text-align: center;
+     }
+
+Make the logo bigger (and responsive by using viewport unit vw) in a different color. First name it with id:
+
+      <h1 id="logo"> Goooogle </h1>
+
+Then add css codes in style:
+
+     #logo {
+       font-size: 10vw;
+       color: hsla(220, 50%, 50%, 0.9);
+     }
+
+
 
 ---
 
