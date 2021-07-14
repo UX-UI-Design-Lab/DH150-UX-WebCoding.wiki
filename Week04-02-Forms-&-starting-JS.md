@@ -33,7 +33,14 @@ What do you think about these? Why do you think it matters how to name/label the
 
 ### Form
 
-`<form>` 
+`<form>` is html element that sets up to process the user's inputs. `<form>` in itself doesn't work or show anything but it serves to deliver the information collected by its children (or the user input elements it contains) to back-end servers. therefore, in `<form>`, we expect to have "submit", either as a button, to activate the delivery action between front-end (the webpage) to the back-end (network, or more specifically HTTP protocol). 
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
+
+The elements you can include in `<form>` box are: `<button>`, `<fieldset>`, `<input>`, `<object>`, `<output>`, `<select>`, `<textarea>`. We will focus on `<input>` and `<button>` in this demo.
+
+https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/elements
+
 
 ---
 
