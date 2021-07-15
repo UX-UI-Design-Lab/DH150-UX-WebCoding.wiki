@@ -216,19 +216,149 @@ from https://www.w3schools.com/whatis/whatis_htmldom.asp
 
 ---
 
+Javascript can access to DOM node only by asking the document (that means the `<html>` the top of the tree, but people call it as root.
+
+Here is the process how you can let javascript to access the html element 
+
+- ask the document to find the element you want to access, and get the address of it (so javascript can visit)
+- write down the address in the empty notepad (= var, first define a variable and put the address there)
+- visit that address, open and get inside to find the value you want to change
+
+I will repeat this process in javascript way 
+- ask document to find the address of the element by css selector, document.querySelector("SOMETHING");
+- define a variable, ex. mySOMETHING, and put the address document found. var mySOMETHING = document.querySelector("SOMETHING");
+- visit the address and open it, and find the attribute you want to change, mySOMETHING.style.color
+- put the new value for that attribute. mySOMETHING.style.color = "darkgreen";
+
+Let's convert it to javascript:
+
+first, I will double-check the element and decide how I would like to call/find it.
+
+      <h1 id="logo"> Goooogle </h1>
+
+I know I can find this element by `h1` or `#logo` for css Selector (the way how css calls it). I will use id, `#logo`.
+
+In `<script>`:
+
+     var myLogo = document.querySelector("#logo");
+
+I can check if javascript can find it. Let's see what it has in style, the color.
+
+     console.log(myLogo.style.color);
+
+and what the text inside the html h1 tag is about (= the "Gooogle" text) - it is called "innerHTML". Case sensitive.
+
+     console.log(myLogo.innerHTML);
+
+if I open the developer tool (inspect) > console, I can see two lines about color and the text inside of the tag.
+
+So, if I want to change the value of those attribute, 
+
+     myLogo.innerHTML = "Yoooch!";
+     myLogo.style.color = "darkgreen";
+
 https://developer.mozilla.org/en-US/docs/Web/API/Document_object_model/Locating_DOM_elements_using_selectors
 
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var
 
+
+
+for your curiosity, there can be other ways to clear the variable in js:
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const
+
+---
 
 #### basic syntax
 
+The basic rules about how to write javascript codes:
+
+- each line of comment should end with `;` (semicolon)
+- it is case sensitive, be cautious when you use upper cases
+- camel case (ex. oneTwo) : because javascript doesn't like dash/hyphen `-`, the css properties with `-` will be understood as camel case. The first letter of the second keyword will turn uppercase. Ex. `background-color` will be `backgroundColor` in js
+- normally, `.` in the method (function) of the js means "open and go inside" (totally my way of understanding!)
+
+---
+
 #### setting up // location of script
 
+Where you place the script (instruction), javascript may or may not handle your commend properly. 
+
+- Try to move the whole `<script>` before `<body>` -- what happens?
+- Try to move the whole `<script>` inside html, before `#logo` -- test it and see what happens.
+
+Because javascript can only know about the html DOM (of the current html) by the line it placed, so if the html you want to know appears after `<script>`, javascript would show this kind of error:
+
+>> activity04-04.html?searchQuary=hello!:101 Uncaught TypeError: Cannot read property 'innerHTML' of null
+    at activity04-04.html?searchQuary=hello!:101
+
+The best place is, therefore, very end of body, before you place `</body>` to make sure no more element need to be counted. 
+
+what if I have `<script>` after `<body>` but before `</html>` -- actually it will work too but may not work in a certain situation. 
+
+---
+
+#### Event handling (ex. mouse event)
+
+Let's find the way to get the input text from `<input>`. We know what we set up the placeholder. In the similar way, the input text is supposed to be saved in value attribute.
+
+     var myInput = document.querySelector("#searchInput");
+     console.log(myInput.placeholder);
+     console.log(myInput.value);
+
+To see more attribute you can refer to: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input
+
+At the initial state, there is no user input, so myInput.value shows NULL (which means empty or nothing).
+
+What we need to somebody who will watch the input box and get the text. We will use "button" for that purpose. So, the scenario is, when the button clicked, check inputbox and get whatever the user entered. Make sure the button is ready. 
+
+     <button type="button" id="searchBTN">
+
+First, I need to find the button. 
+
+     var myBTN = document.querySelector("#searchBTN");
+
+and for this button, I need to install a special headset (or a receiver?) to listen. This is what we call "event listener". To use the event listener, you need to specify what kind of event you want the button to watch out (otherwise, there are so many things going on and easily distracted and confused...). I would say, "button, you need to listen only the click event, which means when the mouse clicks on you". then, I will say, when it happens do this (and assign the job to do = function). Let call that job-to-do after click event as "changeLogo".
+
+     myBTN.addEventListener("click", changeLogo);
+
+Now, I need to describe the detail instruction for changeLogo. It is actually a function (= a set of instructions). I will use function() to define the instructions and name it as changeLogo().
+
+     var newLogo = "";
+
+first, be ready with the variable that save the inputed text -- let's call it newLogo. I will put the initial value as NULL string, or "".
+
+and define changeLogo(). It is a function, which means it contains the multiple lines of code in it - so, curly bracket { } is used.
+
+     function changeLogo() {
+       newLogo = myInput.value;  /* get the string from input box */
+       myInput.value = "";       /* to reset the input */
+       console.log(newLogo);     /* check the input text is correctly saved in newLogo */
+       myLogo.innerHTML = newLogo;   /* put that user-input in myLogo */
+     }
+
+Test and check if your input changes the logo properly.
+
+NOTE: enter doesn't work for changeLogo -- can you guess why? how would you want to try to make enter work in the same way the button click?
+
+https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
 
 ---
 
 #### activity: JS DOM manipulation
 
+Can you make your own example of this fake search site?
+
+- place the logo + input box + button (ex. "change") in the center of the screen
+- make a focus visible
+- add javascript to handle logo text
+- add javascript to get the user input from input box
+- add javascript (mouse click event) for the button to replace the logo text with the input text 
+- feel free to have fun to change other styles of the logo (background color, color, font size)
+- (extra) can you change the background color of the whole body into black?
+
+Submit the url of the work by Thursday midnight. 
+
 ---
-
-
