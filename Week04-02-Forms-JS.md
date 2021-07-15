@@ -291,8 +291,7 @@ Where you place the script (instruction), javascript may or may not handle your 
 
 Because javascript can only know about the html DOM (of the current html) by the line it placed, so if the html you want to know appears after `<script>`, javascript would show this kind of error:
 
->> activity04-04.html?searchQuary=hello!:101 Uncaught TypeError: Cannot read property 'innerHTML' of null
-    at activity04-04.html?searchQuary=hello!:101
+>> Uncaught TypeError: Cannot read property 'innerHTML' of null
 
 The best place is, therefore, very end of body, before you place `</body>` to make sure no more element need to be counted. 
 
