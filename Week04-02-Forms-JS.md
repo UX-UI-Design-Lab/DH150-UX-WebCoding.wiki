@@ -293,7 +293,7 @@ Because javascript can only know about the html DOM (of the current html) by the
 
 >> Uncaught TypeError: Cannot read property 'innerHTML' of null
 
-The best place is, therefore, very end of body, before you place `</body>` to make sure no more element need to be counted. 
+The best place is, therefore, at the very end of the body, before you place `</body>` to make sure no more element need to be counted. 
 
 what if I have `<script>` after `<body>` but before `</html>` -- actually it will work too but may not work in a certain situation. 
 
