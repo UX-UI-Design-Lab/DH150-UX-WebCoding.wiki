@@ -214,13 +214,15 @@ In javascript, the content and structure of `<html>` that javascript belongs to 
 
 from https://www.w3schools.com/whatis/whatis_htmldom.asp
 
+---
+
+https://developer.mozilla.org/en-US/docs/Web/API/Document_object_model/Locating_DOM_elements_using_selectors
 
 
-#### `<script>` location
 
 #### basic syntax
 
-#### setting up 
+#### setting up // location of script
 
 
 ---
