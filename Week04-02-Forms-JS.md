@@ -69,14 +69,10 @@ It has the brand title, and input box, and a button! But let's make it look bett
        transform: translate(-50%, -50%);
      }
 
-But, I feel it looks heavy - so I will pull the searchBox up. and make all center-aligned.
+make all center-aligned.
 
      #searchBox {
-       position: absolute;
-       top: 50%;
-       left: 50%;
-       transform: translate(-50%, -100%);
-
+       ...
        text-align: center;
      }
 
@@ -91,6 +87,97 @@ Then add css codes in style:
        color: hsla(220, 50%, 50%, 0.9);
      }
 
+(if you want to make the colorful rainbow logo, try <span> to change each letter's color)
+
+     <h1 id="logo"> <span id="redG">G</span>oooogle </h1>
+
+and style,
+
+     #redG {
+       color: red;
+     }
+
+---
+
+Let's work on the input box. First, I will put the "search anything" as a default input of the box (= placeholder) which will be removed when a user starts typing in the input box.
+
+     <input type="search" id="searchInput" placeholder="search anything">  </input>
+      
+And setup this for the any text input (by type = "text" or "search", they are pretty same). then, make the input box size properly - by font-size (to make the font responsive, I used vw and em together). 
+
+     #searchInput {
+       width: 100%;
+       font-size: calc(0.5vw + 1em);
+       padding-top: 0.5em;
+       padding-bottom: 0.5em;
+       padding-left: 1em;
+       padding-right: 2.5em;
+       border-radius: 1.25em;
+
+       border: 1px solid hsla(0, 0%, 70%, 0.5);
+     }
+
+And setup the button style (I will share the font-size and padding) and use the logo color as a focus color. 
+
+       #searchBTN {
+         font-size: calc(0.5vw + 1em);
+         padding: 0.5em 1em;
+         border-radius: 1.25em;
+         margin: 0.5em;
+         background-color: hsla(220, 50%, 50%, 0.9);
+         color: white;
+         border: 1px solid hsla(220, 0%, 70%, 0.5);
+       }
+
+Maybe good to add hover effect with a shadow:
+
+     #searchInput:hover {
+       filter: drop-shadow(1px 1px 5px hsla(220, 0%, 70%, 0.7))
+     }
+
+In addition, for the button, I will add css code to change the cursor to make the cursor shape as pointer:
+
+     #searchBTN:hover {
+       filter: drop-shadow(1px 1px 5px hsla(220, 0%, 70%, 0.7));
+       cursor: pointer;
+     }
+
+Maybe better to have stronger visual focus, since the blue over blue button may not be easy to spot. You can add multiple borders, especially using box-shadow. You can see at least three ways you can add the border lines.
+
+     #searchBTN:focus {
+       filter: drop-shadow(1px 1px 5px hsla(220, 0%, 70%, 0.7));
+       border: 3px solid hsla(220, 50%, 70%, 0.5);
+       box-shadow: 0px 0px 0px 6px hsla(320, 50%, 50%, 0.5);
+       outline: 5px solid hsla(320, 50%, 50%, 1);
+     }
+
+     #searchInput:focus {
+       filter: drop-shadow(1px 1px 5px hsla(220, 0%, 70%, 0.7));
+       border: 1px solid hsla(220, 50%, 70%, 0.5);
+       box-shadow: 0px 0px 0px px hsla(320, 50%, 50%, 0.5);
+       outline: 5px solid hsla(320, 50%, 50%, 1);
+     }
+
+---
+
+Just for fun, maybe we can add search icon and change the button as "search" 
+
+- go to https://fonts.google.com/icons
+- find "search" icon, https://fonts.google.com/icons?icon.query=search
+- click the icon you want to use in order to open the right panel with instruction
+- copy the icon font code (html) `<span class="material-icons-outlined"> search </span>`
+- paste the code inside `<button>` in your html
+- click "instruction" of the right panel, click the second tab "Guides" and click the matieral icon guide or visit: https://developers.google.com/fonts/docs/material_icons#setup_method_1_using_via_google_fonts
+- copy the link code `<link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet">` and paste in your `<head>`
+
+     <html>
+     <head> 
+       <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+     </head>
+     <style>
+     ...
+     </style>
 
 
 ---
