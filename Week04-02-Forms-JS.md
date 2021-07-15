@@ -41,9 +41,13 @@ The elements you can include in `<form>` box are: `<button>`, `<fieldset>`, `<in
 
 https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/elements
 
-`<input>` can cover almost everthing listed above by its attribute type. 
+`<input>` can cover almost everthing listed above by its attribute type. You can particularly indicate what kind of input you are expecting. 
 
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input
+
+https://developer.mozilla.org/en-US/docs/Learn/Forms/HTML5_input_types
+
+---
 
 Let's try one! The most frequently used case would be search. Maybe we can have fun to make a google like search site (of course it is fake, for markup only). So, I will put the basic layout of the information. 
 
@@ -60,7 +64,14 @@ Let's try one! The most frequently used case would be search. Maybe we can have 
        </body>
      <html>
 
-It has the brand title, and input box, and a button! But let's make it look better (some css style - will mimic the google site). I will wrap `h1`, `input`, and `button` with `div` so that they can move them as one box. Then, pull that box down located in the center of the screen. This is a useful css code when you want to place the item centered (horizontal + vertical). 
+
+You can also use `<input type="button" ...>` instead of `<button>`. They are pretty similar but `<button>` can be easier to change styles. 
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button
+
+---
+
+Now It has the brand title Gooooogle, and input box, and a button! But let's make it look better (some css style - will mimic the google site). I will wrap `h1`, `input`, and `button` with `div` so that they can move them as one box. Then, pull that box down located in the center of the screen. This is a useful css code when you want to place the item centered (horizontal + vertical). 
 
      #searchBox {
        position: absolute;
@@ -159,7 +170,7 @@ Maybe better to have stronger visual focus, since the blue over blue button may 
      }
 
 
-It is enough review for styling - so let's make this work.
+It is enough review for styling - so let's make this work. I will set name attribute of input so I can use the entered input value (typing) later. Then, I will wrap the user-input part with `<form>`
 
      <div id="searchBOX">
        <h1 id="logo"> Goooogle </h1>
@@ -171,9 +182,10 @@ It is enough review for styling - so let's make this work.
        </form>
      </div>
 
+
 ---
 
-What I plan to do is to use the user's input (a word) and replace the Goooogle logo with that word. It is the ultimate goal the activity.
+What I plan to do is to use the user's input (a word) and replace the Goooogle logo with that word. It is the ultimate goal the activity. But first, we need to understand how javascript works (over html).
 
 ---
 
