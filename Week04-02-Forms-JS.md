@@ -158,31 +158,30 @@ Maybe better to have stronger visual focus, since the blue over blue button may 
        outline: 5px solid hsla(320, 50%, 50%, 1);
      }
 
+
+It is enough review for styling - so let's make this work.
+
+     <div id="searchBOX">
+       <h1 id="logo"> Goooogle </h1>
+       <form>
+         <input type="search" id="searchInput" name="searchQuary" placeholder="search anything">  </input>
+         <button id="searchBTN">
+           search
+         </button>
+       </form>
+     </div>
+
 ---
 
-Just for fun, maybe we can add search icon and change the button as "search" 
-
-- go to https://fonts.google.com/icons
-- find "search" icon, https://fonts.google.com/icons?icon.query=search
-- click the icon you want to use in order to open the right panel with instruction
-- copy the icon font code (html) `<span class="material-icons-outlined"> search </span>`
-- paste the code inside `<button>` in your html
-- click "instruction" of the right panel, click the second tab "Guides" and click the matieral icon guide or visit: https://developers.google.com/fonts/docs/material_icons#setup_method_1_using_via_google_fonts
-- copy the link code `<link href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet">` and paste in your `<head>`
-
-     <html>
-     <head> 
-       <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-     </head>
-     <style>
-     ...
-     </style>
-
+What I plan to do is to use the user's input (a word) and replace the Goooogle logo with that word. It is the ultimate goal the activity.
 
 ---
 
 ### Javascript, basics
+
+
+
+
 
 #### `<script>` location
 
