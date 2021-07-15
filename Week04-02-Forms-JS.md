@@ -191,7 +191,28 @@ What I plan to do is to use the user's input (a word) and replace the Goooogle l
 
 ### Javascript, basics
 
+Javascript is (metaphorically) the group of servants - if you remember Downton Abbey, they are hidden and work silently and follow the directions. But each of them are very much isolated and can see only what they are supposed to know (or be allow to know). Therefore the direction (script) should be written based on their ability. 
 
+To start, you can check if you can communicate via javascript. In `<script>`, try:
+
+- `alert("hi!");`
+- `console.log("hey~");`
+
+Alert message box will be shown with the text "hi!". If you open inspect > console (and check the log), you can see "hey~" there. I prefer using the silent hidden way by console.log - alert is sometimes too bothering and hard to turn off. 
+
+These are often used to check what javascript understand by that line of the code. If the message shows something different from what you expect, you need to check the logic or pre-condition you assumed what javascript would know, but actually not.
+
+#### html DOM
+
+The cool thing javascript can do is to access the every corder of html and do what you commend to do. But, to make it possible, javascript first need to know the structure of the house (html), for example where is the main room, where is master's bed room, where is kitchen, where is library. The structure of html (house) that javascript understand is called "Document-Object-Model" or DOM.
+
+https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction 
+
+In javascript, the content and structure of `<html>` that javascript belongs to is "document". The document has tree structure (but not the tree in the nature but tree in data structure). Each tag (html element) is a node of the tree.
+
+![html DOM](https://www.w3schools.com/whatis/img_htmltree.gif)
+
+from https://www.w3schools.com/whatis/whatis_htmldom.asp
 
 
 
@@ -201,7 +222,6 @@ What I plan to do is to use the user's input (a word) and replace the Goooogle l
 
 #### setting up 
 
-#### html DOM
 
 ---
 
