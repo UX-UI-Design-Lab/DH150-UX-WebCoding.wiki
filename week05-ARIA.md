@@ -82,7 +82,7 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
 
 #### ARIA label
 
-But what if someone want to put the label visible, for example, social media icons (and other icon fonts)? 
+What if someone wants to put the label visible, for example, social media icons (and other icon fonts)? 
 
 The social media links has only "link" - and known as "link" when Screen reader reads them. I can make it better by adding Label. 
 
@@ -98,7 +98,7 @@ The social media links has only "link" - and known as "link" when Screen reader 
      <label for="gettyYoutube"> Visit Getty Research Youtube </label>
        <a href="https://www.youtube.com/gettymuseum" id="gettyYoutube" target="_blank" class="fab fa-youtube-square"></a>
 
-But it will require much more space than expected. 
+But, it will require much more space than expected. 
 
 
  
