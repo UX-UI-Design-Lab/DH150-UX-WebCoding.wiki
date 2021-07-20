@@ -1,7 +1,7 @@
 Objectives:
 1. Label
 2. Activity: Screen reader
-3. ARIA attributes
+3. ARIA attributes, aria-label
 4. Accessibility functions: font-size + dark-mode
 5. Assignment05 
 6. Discussion: no aria is better than bad aria
@@ -98,11 +98,52 @@ The social media links has only "link" - and known as "link" when Screen reader 
      <label for="gettyYoutube"> Visit Getty Research Youtube </label>
        <a href="https://www.youtube.com/gettymuseum" id="gettyYoutube" target="_blank" class="fab fa-youtube-square"></a>
 
-But, it will require much more space than expected. 
+But, it will require much more space than expected, which may not look very efficient on the narrow small screen.
 
+Another way we can try is to provide the label with ARIA. 
 
- 
+You can add ARIA attributes of HTML to specify (or modify) the role, to change the status and properties more accessible (but may not need to be visible). 
 
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques
 
+To start, let's test how to use ARIA - I can see `aria-label`. 
 
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-label_attribute
+
+https://www.w3.org/TR/wai-aria/#aria-label
+
+     <a href="https://www.facebook.com/gettymuseum" id="gettyFacebook" target="_blank" class="fab fa-facebook-square" aria-label="Visit Getty Research Facebook"></a>
+
+It works! It only shows the icon, but the screen-reader can explain it.
+
+---
+
+#### aria-labelledby and aria-describedby
+
+FYI, you can mimic `<label>` with `aria-labelledby` (two Ls) and add more info with `aria-describedby`). I recommend to use `<label>` but sometimes `<label>` cannot handle situations like having heading or having hyper link a in it. To use `aria-labelledby` and `aria-describedby`, you will use ID to link to the text of that ID-ed element has.
+
+It may be useful in some situations, but it is not considered as a reliable solution in general - it may not work as expected in some browsers and with some elements. Check further information here: 
+
+https://www.tpgi.com/short-note-on-aria-label-aria-labelledby-and-aria-describedby/
+
+---
+
+As a demo, I will show what happens when I replace logos (SVGs, on the header and the footer) - in terms of screen-reader's action. I will apply aria to fix the issues.
+
+---
+
+We will put some more icon buttons. 1) to make font-size bigger or smaller; 2) to toggle the dark vs. light mode. 
+
+- find the icon to use (ex. material icons) and download them. (and I will show how to use the external files and explain how to find a relative path.)
+- add the icons to the webpage by code as you want. (ex. right top corner, sized in 48 x 48 px, assign IDs)
+- add javascript to control the icon (document.querySelector)
+- add javascript to get user's click event
+- add javascript to run a function to make a change (set a new font-size or set a new background-color and font color)
+- check the functionality
+- check focus
+- check with screen-reader and improve the accessibility if needed. 
+
+---
+
+Assignment05: Manual testing with Screen-reader
 
