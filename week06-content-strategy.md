@@ -97,9 +97,9 @@ On visual design, we can try a bit more with the images and layout. This demo is
 
 In wee, we started with the goal of the project and summary of research with five museum websites. First I would like to make this work with proper `<head>`. 
 
-Then, I would like to organize the structure and provide some images.
+Then, I would like to organize the structure and provide some images - but at this time, I will consider all the images are decorative or there is text-based information and the images are supplementary (and ignorable). --> and so it is for the screenshots of the testing, because we have the text summary of the scores.
 
----
+I will use css background-image to make the images responsive. 
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/background
 
@@ -113,9 +113,26 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/flex
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox
 
-
 ### side menu, nav bar
 
-### accessible multimedia player
+I will use @media rule to hide/show the menu bar depending on the screen size.
+
+### accessible embedded items: map & multimedia player
+
+The embedded items are very tricky in terms of accessibility. I will show some common mistakes in embedded media via iframes (ex. missing title). 
+
+http://web-accessibility.carnegiemuseums.org/content/third-party/
+
+http://web-accessibility.carnegiemuseums.org/content/audio-video/
+
+https://ableplayer.github.io/ableplayer/
+
+http://web-accessibility.carnegiemuseums.org/content/maps/
+
 
 ### next WCAG(3.0) toward plain-language & content strategy
+
+Check out the next version of WCAG guideline (3.0) and see the direction to go. HINT: it is more toward content and easy to understand in writing. 
+
+https://www.w3.org/TR/wcag-3.0/
+
