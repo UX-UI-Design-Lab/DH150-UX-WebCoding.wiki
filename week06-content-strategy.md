@@ -137,7 +137,9 @@ We will have a discussion activity about three gov. sites
 - https://www.usa.gov/
 - https://www.japan.go.jp/
 
-You will be asked to review these sites with your partner. Then, 1) list up the accessibility issues - perceivable, operable, understandable, Robust principles) and 2) overall assessment about those sites (which one you think better in terms of user experience). Share the thoughts and discussion on CCLE.
+You will be asked to review these sites with your partner. Then, 1) list up the accessibility issues - perceivable, operable, understandable, Robust principles) and 2) overall assessment (what you think good vs. not-good). Share the thoughts and discussion on CCLE.
+
+team-UK: Jacob + Valentin, team-USA: Labiba + Natalie, team-Japan: Josiah + Leah.
 
 ### next WCAG(3.0) toward plain-language & content strategy
 
