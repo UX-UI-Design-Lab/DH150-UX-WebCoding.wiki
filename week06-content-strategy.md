@@ -129,10 +129,27 @@ https://ableplayer.github.io/ableplayer/
 
 http://web-accessibility.carnegiemuseums.org/content/maps/
 
+---
+
+We will have a discussion activity about three gov. sites
+
+- https://www.gov.uk/
+- https://www.usa.gov/
+- https://www.japan.go.jp/
+
+You will review these sites with your partner. Then, 1) list up the accessibility issues - perceivable, operable, understandable, Robust principles) and 2) overall assessment about those sites (which one you think better in terms of user experience). Share the thoughts and discussion on CCLE
 
 ### next WCAG(3.0) toward plain-language & content strategy
 
 Check out the next version of WCAG guideline (3.0) and see the direction to go. HINT: it is more toward content and easy to understand in writing. 
 
 https://www.w3.org/TR/wcag-3.0/
+
+[A bit more of content strategy + design, introductory briefs from some references](https://docs.google.com/presentation/d/1vrhH1KJ56kqLEocJszEuji55XxOXxldcJYgdr23q4Us/edit?usp=sharing)
+
+References:
+- Content strategy for the web by Kristina Halvorson & Mellissa Rach
+- Content Design by Sarah Richards
+- Letting go of the Words - Writing web content that works by Janice Redish
+
 
